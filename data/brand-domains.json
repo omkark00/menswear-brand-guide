@@ -1,0 +1,1880 @@
+{
+  "7 For All Mankind": {
+    "domain": "7forallmankind.com",
+    "source": "override"
+  },
+  "A. Lange & Söhne": {
+    "domain": "alange-soehne.com",
+    "source": "override"
+  },
+  "AG Jeans": {
+    "domain": "agjeans.com",
+    "source": "clearbit",
+    "matched": "AG Jeans",
+    "score": 27
+  },
+  "AMI Paris": {
+    "domain": "amiparis.com",
+    "source": "corrected"
+  },
+  "APC": {
+    "domain": "apc.fr",
+    "source": "override"
+  },
+  "ASICS": {
+    "domain": "asics.com",
+    "source": "clearbit",
+    "matched": "ASICS",
+    "score": 27
+  },
+  "ASOS": {
+    "domain": "asos.com",
+    "source": "clearbit",
+    "matched": "ASOS plc",
+    "score": 15
+  },
+  "ATM": {
+    "domain": "atmcollection.com",
+    "source": "corrected"
+  },
+  "Abercrombie & Fitch": {
+    "domain": "abercrombie.com",
+    "source": "override"
+  },
+  "Acne Studios": {
+    "domain": "acnestudios.com",
+    "source": "clearbit",
+    "matched": "Acne Studios",
+    "score": 27
+  },
+  "Acqua di Parma": {
+    "domain": "acquadiparma.com",
+    "source": "override"
+  },
+  "Adidas": {
+    "domain": "adidas.com",
+    "source": "corrected"
+  },
+  "Adidas (Entry)": {
+    "domain": "adidas.com",
+    "source": "override"
+  },
+  "Aesop": {
+    "domain": "aesop.com",
+    "source": "override"
+  },
+  "Aimé Leon Dore": {
+    "domain": "aimeleondore.com",
+    "source": "override"
+  },
+  "Alden": {
+    "domain": "aldenshoe.com",
+    "source": "corrected"
+  },
+  "Aldo": {
+    "domain": "aldoshoes.com",
+    "source": "clearbit",
+    "matched": "ALDO Shoes",
+    "score": 15
+  },
+  "Alex Mill": {
+    "domain": "alexmill.com",
+    "source": "override"
+  },
+  "Alexander McQueen": {
+    "domain": "alexandermcqueen.com",
+    "source": "clearbit",
+    "matched": "Alexander McQueen",
+    "score": 27
+  },
+  "Alfani": {
+    "domain": "macys.com",
+    "source": "override"
+  },
+  "AllSaints": {
+    "domain": "allsaints.com",
+    "source": "clearbit",
+    "matched": "AllSaints",
+    "score": 27
+  },
+  "Allbirds": {
+    "domain": "allbirds.com",
+    "source": "override"
+  },
+  "Allen Edmonds": {
+    "domain": "allenedmonds.com",
+    "source": "override"
+  },
+  "Alo Yoga": {
+    "domain": "aloyoga.com",
+    "source": "override"
+  },
+  "Alpha Industries": {
+    "domain": "alphaindustries.com",
+    "source": "clearbit",
+    "matched": "Alpha Industries",
+    "score": 27
+  },
+  "Amazon Essentials": {
+    "domain": "amazon.com",
+    "source": "override"
+  },
+  "American Eagle": {
+    "domain": "ae.com",
+    "source": "override"
+  },
+  "Amiri": {
+    "domain": "amiri.com",
+    "source": "clearbit",
+    "matched": "AMIRI",
+    "score": 27
+  },
+  "Amouage": {
+    "domain": "amouage.com",
+    "source": "override"
+  },
+  "Apple Watch": {
+    "domain": "apple.com",
+    "source": "override"
+  },
+  "Arc'teryx": {
+    "domain": "arcteryx.com",
+    "source": "override"
+  },
+  "Armani Exchange": {
+    "domain": "armani.com",
+    "source": "override"
+  },
+  "Audemars Piguet": {
+    "domain": "audemarspiguet.com",
+    "source": "override"
+  },
+  "Axe / Lynx": {
+    "domain": "axe.com",
+    "source": "override"
+  },
+  "Azzaro": {
+    "domain": "azzaro.com",
+    "source": "override"
+  },
+  "Aéropostale": {
+    "domain": "aeropostale.com",
+    "source": "override"
+  },
+  "BAPE": {
+    "domain": "bape.com",
+    "source": "corrected"
+  },
+  "Balenciaga": {
+    "domain": "balenciaga.com",
+    "source": "clearbit",
+    "matched": "Balenciaga SA",
+    "score": 15
+  },
+  "Balmain": {
+    "domain": "balmain.com",
+    "source": "clearbit",
+    "matched": "Balmain",
+    "score": 27
+  },
+  "Baltic": {
+    "domain": "baltic-watches.com",
+    "source": "override"
+  },
+  "Banana Republic": {
+    "domain": "bananarepublic.gap.com",
+    "source": "override"
+  },
+  "Bar III": {
+    "domain": "macys.com",
+    "source": "override"
+  },
+  "Barbour": {
+    "domain": "barbour.com",
+    "source": "clearbit",
+    "matched": "Barbour",
+    "score": 27
+  },
+  "Barena Venezia": {
+    "domain": "barenavenezia.com",
+    "source": "clearbit",
+    "matched": "Barena Venezia",
+    "score": 27
+  },
+  "Baume & Mercier": {
+    "domain": "baume-et-mercier.com",
+    "source": "override"
+  },
+  "Beckett Simonon": {
+    "domain": "beckettsimonon.com",
+    "source": "override"
+  },
+  "Bell & Ross": {
+    "domain": "bellross.com",
+    "source": "override"
+  },
+  "Belstaff": {
+    "domain": "belstaff.com",
+    "source": "clearbit",
+    "matched": "Belstaff",
+    "score": 27
+  },
+  "Ben Sherman": {
+    "domain": "bensherman.com",
+    "source": "clearbit",
+    "matched": "Ben Sherman",
+    "score": 27
+  },
+  "Bergdorf Goodman": {
+    "domain": "bergdorfgoodman.com",
+    "source": "override"
+  },
+  "Berluti": {
+    "domain": "berluti.com",
+    "source": "clearbit",
+    "matched": "Berluti",
+    "score": 27
+  },
+  "Billy Reid": {
+    "domain": "billyreid.com",
+    "source": "clearbit",
+    "matched": "Billy Reid",
+    "score": 27
+  },
+  "Birkenstock": {
+    "domain": "birkenstock.com",
+    "source": "corrected"
+  },
+  "Blancpain": {
+    "domain": "blancpain.com",
+    "source": "override"
+  },
+  "Blundstone": {
+    "domain": "blundstone.com",
+    "source": "override"
+  },
+  "Bode": {
+    "domain": "bode.com",
+    "source": "corrected"
+  },
+  "Boggi Milano": {
+    "domain": "boggi.com",
+    "source": "clearbit",
+    "matched": "Boggi Milano",
+    "score": 21
+  },
+  "Boglioli": {
+    "domain": "bogliolimilano.com",
+    "source": "clearbit",
+    "matched": "Boglioli",
+    "score": 27
+  },
+  "Bond No. 9": {
+    "domain": "bondno9.com",
+    "source": "override"
+  },
+  "Bonobos": {
+    "domain": "bonobos.com",
+    "source": "clearbit",
+    "matched": "Bonobos",
+    "score": 27
+  },
+  "Bottega Veneta": {
+    "domain": "bottegaveneta.com",
+    "source": "clearbit",
+    "matched": "Bottega Veneta",
+    "score": 27
+  },
+  "Breguet": {
+    "domain": "breguet.com",
+    "source": "override"
+  },
+  "Breitling": {
+    "domain": "breitling.com",
+    "source": "override"
+  },
+  "Brew": {
+    "domain": "brew-watches.com",
+    "source": "override"
+  },
+  "Brioni": {
+    "domain": "brioni.com",
+    "source": "clearbit",
+    "matched": "Brioni",
+    "score": 27
+  },
+  "Brooks Brothers": {
+    "domain": "brooksbrothers.com",
+    "source": "override"
+  },
+  "Brunello Cucinelli": {
+    "domain": "brunellocucinelli.com",
+    "source": "override"
+  },
+  "Bruno Marc": {
+    "domain": "brunomarc.com",
+    "source": "override"
+  },
+  "Brut": {
+    "domain": "brut.com",
+    "source": "override"
+  },
+  "Buck Mason": {
+    "domain": "buckmason.com",
+    "source": "override"
+  },
+  "Bulova": {
+    "domain": "bulova.com",
+    "source": "override"
+  },
+  "Burberry": {
+    "domain": "burberry.com",
+    "source": "clearbit",
+    "matched": "Burberry",
+    "score": 27
+  },
+  "Bvlgari": {
+    "domain": "bulgari.com",
+    "source": "corrected"
+  },
+  "Byredo": {
+    "domain": "byredo.com",
+    "source": "override"
+  },
+  "COS": {
+    "domain": "cos.com",
+    "source": "override"
+  },
+  "Calvin Klein": {
+    "domain": "calvinklein.com",
+    "source": "override"
+  },
+  "Canada Goose": {
+    "domain": "canadagoose.com",
+    "source": "override"
+  },
+  "Canali": {
+    "domain": "canali.com",
+    "source": "clearbit",
+    "matched": "Canali",
+    "score": 27
+  },
+  "Carhartt": {
+    "domain": "carhartt.com",
+    "source": "clearbit",
+    "matched": "Carhartt",
+    "score": 27
+  },
+  "Carhartt WIP": {
+    "domain": "carhartt-wip.com",
+    "source": "override"
+  },
+  "Carmina": {
+    "domain": "carminashoemaker.com",
+    "source": "override"
+  },
+  "Carolina Herrera": {
+    "domain": "carolinaherrera.com",
+    "source": "override"
+  },
+  "Cartier": {
+    "domain": "cartier.com",
+    "source": "override"
+  },
+  "Casio": {
+    "domain": "casio.com",
+    "source": "override"
+  },
+  "Certina": {
+    "domain": "certina.com",
+    "source": "override"
+  },
+  "Champion": {
+    "domain": "champion.com",
+    "source": "clearbit",
+    "matched": "Champion",
+    "score": 27
+  },
+  "Chanel": {
+    "domain": "chanel.com",
+    "source": "clearbit",
+    "matched": "CHANEL",
+    "score": 27
+  },
+  "Charles Tyrwhitt": {
+    "domain": "charlestyrwhitt.com",
+    "source": "override"
+  },
+  "Chopard": {
+    "domain": "chopard.com",
+    "source": "override"
+  },
+  "Christian Louboutin": {
+    "domain": "christianlouboutin.com",
+    "source": "override"
+  },
+  "Christopher Ward": {
+    "domain": "christopherward.com",
+    "source": "override"
+  },
+  "Chubbies": {
+    "domain": "chubbiesshorts.com",
+    "source": "clearbit",
+    "matched": "Chubbies",
+    "score": 27
+  },
+  "Church's": {
+    "domain": "church-footwear.com",
+    "source": "override"
+  },
+  "Citizen Quartz": {
+    "domain": "citizenwatch.com",
+    "source": "override"
+  },
+  "Citizens of Humanity": {
+    "domain": "citizensofhumanity.com",
+    "source": "override"
+  },
+  "Clarks": {
+    "domain": "clarks.com",
+    "source": "corrected"
+  },
+  "Clive Christian": {
+    "domain": "clivechristian.com",
+    "source": "override"
+  },
+  "Club Monaco": {
+    "domain": "clubmonaco.com",
+    "source": "override"
+  },
+  "Club Room": {
+    "domain": "macys.com",
+    "source": "override"
+  },
+  "Coach": {
+    "domain": "coach.com",
+    "source": "clearbit",
+    "matched": "Coach",
+    "score": 27
+  },
+  "Cole Haan": {
+    "domain": "colehaan.com",
+    "source": "override"
+  },
+  "Columbia": {
+    "domain": "columbia.com",
+    "source": "clearbit",
+    "matched": "Columbia Sportswear",
+    "score": 15
+  },
+  "Comme des Garçons": {
+    "domain": "comme-des-garcons.com",
+    "source": "override"
+  },
+  "Common Projects": {
+    "domain": "commonprojects.com",
+    "source": "override"
+  },
+  "Converse": {
+    "domain": "converse.com",
+    "source": "clearbit",
+    "matched": "Converse",
+    "score": 27
+  },
+  "Corneliani": {
+    "domain": "corneliani.com",
+    "source": "clearbit",
+    "matched": "Corneliani",
+    "score": 27
+  },
+  "Creed": {
+    "domain": "creedboutique.com",
+    "source": "override"
+  },
+  "Crockett & Jones": {
+    "domain": "crockettandjones.com",
+    "source": "override"
+  },
+  "Crocs": {
+    "domain": "crocs.com",
+    "source": "clearbit",
+    "matched": "Crocs",
+    "score": 27
+  },
+  "Cuts": {
+    "domain": "cutsclothing.com",
+    "source": "override"
+  },
+  "DKNY": {
+    "domain": "dkny.com",
+    "source": "clearbit",
+    "matched": "DKNY",
+    "score": 27
+  },
+  "DL1961": {
+    "domain": "dl1961.com",
+    "source": "corrected"
+  },
+  "Daniel Wellington": {
+    "domain": "danielwellington.com",
+    "source": "override"
+  },
+  "Davidoff": {
+    "domain": "davidoff.com",
+    "source": "override"
+  },
+  "Dickies": {
+    "domain": "dickies.com",
+    "source": "clearbit",
+    "matched": "Dickies",
+    "score": 27
+  },
+  "Diesel": {
+    "domain": "diesel.com",
+    "source": "clearbit",
+    "matched": "Diesel",
+    "score": 27
+  },
+  "Dior": {
+    "domain": "dior.com",
+    "source": "corrected"
+  },
+  "Diptyque": {
+    "domain": "diptyqueparis.com",
+    "source": "override"
+  },
+  "Dolce & Gabbana": {
+    "domain": "dolcegabbana.com",
+    "source": "override"
+  },
+  "Doxa": {
+    "domain": "doxawatches.com",
+    "source": "override"
+  },
+  "Dr. Martens": {
+    "domain": "drmartens.com",
+    "source": "override"
+  },
+  "Drake's": {
+    "domain": "drakes.com",
+    "source": "clearbit",
+    "matched": "Drake's",
+    "score": 27
+  },
+  "Dries Van Noten": {
+    "domain": "driesvannoten.com",
+    "source": "override"
+  },
+  "ECCO": {
+    "domain": "ecco.com",
+    "source": "clearbit",
+    "matched": "ECCO Shoes",
+    "score": 15
+  },
+  "Eddie Bauer": {
+    "domain": "eddiebauer.com",
+    "source": "override"
+  },
+  "Edward Green": {
+    "domain": "edwardgreen.com",
+    "source": "override"
+  },
+  "Eleventy": {
+    "domain": "eleventy.it",
+    "source": "clearbit",
+    "matched": "ELEVENTY",
+    "score": 26
+  },
+  "Emporio Armani": {
+    "domain": "armani.com",
+    "source": "override"
+  },
+  "English Leather": {
+    "domain": "englishleather.com",
+    "source": "corrected"
+  },
+  "Etro": {
+    "domain": "etro.com",
+    "source": "clearbit",
+    "matched": "Etro",
+    "score": 27
+  },
+  "Everlane": {
+    "domain": "everlane.com",
+    "source": "clearbit",
+    "matched": "Everlane",
+    "score": 27
+  },
+  "Express": {
+    "domain": "express.com",
+    "source": "clearbit",
+    "matched": "Express",
+    "score": 27
+  },
+  "F.P. Journe": {
+    "domain": "fpjourne.com",
+    "source": "override"
+  },
+  "FILA": {
+    "domain": "fila.com",
+    "source": "clearbit",
+    "matched": "FILA",
+    "score": 27
+  },
+  "Fabletics": {
+    "domain": "fabletics.com",
+    "source": "override"
+  },
+  "Faherty": {
+    "domain": "fahertybrand.com",
+    "source": "override"
+  },
+  "Fair Harbor": {
+    "domain": "fairharborclothing.com",
+    "source": "override"
+  },
+  "Falconeri": {
+    "domain": "falconeri.com",
+    "source": "clearbit",
+    "matched": "Falconeri",
+    "score": 27
+  },
+  "Farer": {
+    "domain": "farer.com",
+    "source": "override"
+  },
+  "Fear of God": {
+    "domain": "fearofgod.com",
+    "source": "corrected"
+  },
+  "Fendi": {
+    "domain": "fendi.com",
+    "source": "clearbit",
+    "matched": "Fendi",
+    "score": 27
+  },
+  "Ferragamo": {
+    "domain": "ferragamo.com",
+    "source": "corrected"
+  },
+  "Filippa K": {
+    "domain": "filippa-k.com",
+    "source": "clearbit",
+    "matched": "Filippa K",
+    "score": 27
+  },
+  "Filson": {
+    "domain": "filson.com",
+    "source": "clearbit",
+    "matched": "Filson",
+    "score": 27
+  },
+  "Fjällräven": {
+    "domain": "fjallraven.com",
+    "source": "override"
+  },
+  "Flint and Tinder": {
+    "domain": "flintandtinder.com",
+    "source": "override"
+  },
+  "Floris London": {
+    "domain": "florislondon.com",
+    "source": "override"
+  },
+  "Forever 21": {
+    "domain": "forever21.com",
+    "source": "clearbit",
+    "matched": "Forever 21",
+    "score": 27
+  },
+  "Fossil": {
+    "domain": "fossil.com",
+    "source": "override"
+  },
+  "Frame": {
+    "domain": "frame-store.com",
+    "source": "corrected"
+  },
+  "Frank and Oak": {
+    "domain": "frankandoak.com",
+    "source": "override"
+  },
+  "Frederic Malle": {
+    "domain": "fredericmalle.com",
+    "source": "override"
+  },
+  "Frederique Constant": {
+    "domain": "frederiqueconstant.com",
+    "source": "override"
+  },
+  "G-Shock": {
+    "domain": "gshock.casio.com",
+    "source": "override"
+  },
+  "G-Star RAW": {
+    "domain": "g-star.com",
+    "source": "override"
+  },
+  "Gap": {
+    "domain": "gap.com",
+    "source": "clearbit",
+    "matched": "Gap",
+    "score": 27
+  },
+  "Garmin": {
+    "domain": "garmin.com",
+    "source": "override"
+  },
+  "Gaziano & Girling": {
+    "domain": "gazianogirling.com",
+    "source": "override"
+  },
+  "George Cleverley": {
+    "domain": "georgecleverley.com",
+    "source": "override"
+  },
+  "Giorgio Armani": {
+    "domain": "armani.com",
+    "source": "override"
+  },
+  "Girard-Perregaux": {
+    "domain": "girard-perregaux.com",
+    "source": "override"
+  },
+  "Givenchy": {
+    "domain": "givenchy.com",
+    "source": "clearbit",
+    "matched": "Givenchy",
+    "score": 27
+  },
+  "Glycine": {
+    "domain": "glycine-watch.ch",
+    "source": "override"
+  },
+  "Golden Goose": {
+    "domain": "goldengoose.com",
+    "source": "override"
+  },
+  "Grand Seiko": {
+    "domain": "grand-seiko.com",
+    "source": "override"
+  },
+  "Grand Seiko (entry)": {
+    "domain": "grand-seiko.com",
+    "source": "override"
+  },
+  "Grant Stone": {
+    "domain": "grantstoneshoes.com",
+    "source": "override"
+  },
+  "Grenson": {
+    "domain": "grenson.com",
+    "source": "override"
+  },
+  "Gucci": {
+    "domain": "gucci.com",
+    "source": "clearbit",
+    "matched": "Gucci",
+    "score": 27
+  },
+  "Guess": {
+    "domain": "guess.com",
+    "source": "clearbit",
+    "matched": "Guess?",
+    "score": 27
+  },
+  "Gymshark": {
+    "domain": "gymshark.com",
+    "source": "override"
+  },
+  "H&M": {
+    "domain": "hm.com",
+    "source": "override"
+  },
+  "H. Moser & Cie": {
+    "domain": "h-moser.com",
+    "source": "override"
+  },
+  "HOKA": {
+    "domain": "hoka.com",
+    "source": "override"
+  },
+  "Halios": {
+    "domain": "halioswatches.com",
+    "source": "override"
+  },
+  "Hamilton": {
+    "domain": "hamiltonwatch.com",
+    "source": "override"
+  },
+  "Helmut Lang": {
+    "domain": "helmutlang.com",
+    "source": "override"
+  },
+  "Hermès": {
+    "domain": "hermes.com",
+    "source": "override"
+  },
+  "Herno": {
+    "domain": "herno.com",
+    "source": "clearbit",
+    "matched": "Herno",
+    "score": 27
+  },
+  "Hoka": {
+    "domain": "hoka.com",
+    "source": "override"
+  },
+  "Hollister": {
+    "domain": "hollisterco.com",
+    "source": "corrected"
+  },
+  "Hublot": {
+    "domain": "hublot.com",
+    "source": "override"
+  },
+  "Hugo Boss": {
+    "domain": "hugoboss.com",
+    "source": "override"
+  },
+  "Hush Puppies": {
+    "domain": "hushpuppies.com",
+    "source": "clearbit",
+    "matched": "Hush Puppies",
+    "score": 27
+  },
+  "INC": {
+    "domain": "macys.com",
+    "source": "override"
+  },
+  "IRO": {
+    "domain": "iroparis.com",
+    "source": "corrected"
+  },
+  "IWC Schaffhausen": {
+    "domain": "iwc.com",
+    "source": "override"
+  },
+  "Indochino": {
+    "domain": "indochino.com",
+    "source": "override"
+  },
+  "Initio": {
+    "domain": "initioparfums.com",
+    "source": "override"
+  },
+  "Invicta": {
+    "domain": "invictawatch.com",
+    "source": "corrected"
+  },
+  "Isabel Marant": {
+    "domain": "isabelmarant.com",
+    "source": "override"
+  },
+  "Isaia": {
+    "domain": "isaia.it",
+    "source": "clearbit",
+    "matched": "Isaia",
+    "score": 26
+  },
+  "Issey Miyake": {
+    "domain": "isseymiyake.com",
+    "source": "override"
+  },
+  "J.Crew": {
+    "domain": "jcrew.com",
+    "source": "override"
+  },
+  "Jacquemus": {
+    "domain": "jacquemus.com",
+    "source": "clearbit",
+    "matched": "JACQUEMUS",
+    "score": 27
+  },
+  "Jaeger-LeCoultre": {
+    "domain": "jaeger-lecoultre.com",
+    "source": "override"
+  },
+  "James Perse": {
+    "domain": "jamesperse.com",
+    "source": "clearbit",
+    "matched": "James Perse",
+    "score": 27
+  },
+  "Jean Paul Gaultier": {
+    "domain": "jeanpaulgaultier.com",
+    "source": "override"
+  },
+  "Jil Sander": {
+    "domain": "jilsander.com",
+    "source": "clearbit",
+    "matched": "Jil Sander",
+    "score": 27
+  },
+  "Jo Malone": {
+    "domain": "jomalone.com",
+    "source": "override"
+  },
+  "Joe's Jeans": {
+    "domain": "joesjeans.com",
+    "source": "override"
+  },
+  "John Lobb (RTW)": {
+    "domain": "johnlobb.com",
+    "source": "override"
+  },
+  "John Lobb Bespoke": {
+    "domain": "johnlobb.com",
+    "source": "override"
+  },
+  "John Varvatos": {
+    "domain": "johnvarvatos.com",
+    "source": "clearbit",
+    "matched": "John Varvatos",
+    "score": 27
+  },
+  "Johnnie-O": {
+    "domain": "johnnie-o.com",
+    "source": "override"
+  },
+  "Johnston & Murphy": {
+    "domain": "johnstonmurphy.com",
+    "source": "override"
+  },
+  "Jovan": {
+    "domain": "jovanmusk.com",
+    "source": "override"
+  },
+  "Junghans": {
+    "domain": "junghans.de",
+    "source": "override"
+  },
+  "Kenneth Cole": {
+    "domain": "kennethcole.com",
+    "source": "clearbit",
+    "matched": "Kenneth Cole",
+    "score": 27
+  },
+  "Kenzo": {
+    "domain": "kenzo.com",
+    "source": "clearbit",
+    "matched": "Kenzo",
+    "score": 27
+  },
+  "Kilian": {
+    "domain": "bykilian.com",
+    "source": "override"
+  },
+  "Kirkland Signature": {
+    "domain": "costco.com",
+    "source": "override"
+  },
+  "Kith": {
+    "domain": "kith.com",
+    "source": "clearbit",
+    "matched": "KITH",
+    "score": 27
+  },
+  "Kiton": {
+    "domain": "kiton.com",
+    "source": "corrected"
+  },
+  "Koio": {
+    "domain": "koio.co",
+    "source": "override"
+  },
+  "Ksubi": {
+    "domain": "ksubi.com",
+    "source": "clearbit",
+    "matched": "Ksubi",
+    "score": 27
+  },
+  "L.L.Bean": {
+    "domain": "llbean.com",
+    "source": "override"
+  },
+  "Laco": {
+    "domain": "laco.de",
+    "source": "override"
+  },
+  "Lacoste": {
+    "domain": "lacoste.com",
+    "source": "clearbit",
+    "matched": "Lacoste",
+    "score": 27
+  },
+  "Lanvin": {
+    "domain": "lanvin.com",
+    "source": "clearbit",
+    "matched": "LANVIN",
+    "score": 27
+  },
+  "Le Labo": {
+    "domain": "lelabofragrances.com",
+    "source": "override"
+  },
+  "Lemaire": {
+    "domain": "lemaire.fr",
+    "source": "clearbit",
+    "matched": "LEMAIRE",
+    "score": 26
+  },
+  "Levi's": {
+    "domain": "levi.com",
+    "source": "override"
+  },
+  "Levi's Premium": {
+    "domain": "levi.com",
+    "source": "override"
+  },
+  "Loewe": {
+    "domain": "loewe.com",
+    "source": "clearbit",
+    "matched": "LOEWE",
+    "score": 27
+  },
+  "Longines": {
+    "domain": "longines.com",
+    "source": "override"
+  },
+  "Lorier": {
+    "domain": "lorierwatches.com",
+    "source": "override"
+  },
+  "Loro Piana": {
+    "domain": "loropiana.com",
+    "source": "clearbit",
+    "matched": "Loro Piana",
+    "score": 27
+  },
+  "Louis Vuitton": {
+    "domain": "louisvuitton.com",
+    "source": "override"
+  },
+  "Luca Faloni": {
+    "domain": "lucafaloni.com",
+    "source": "clearbit",
+    "matched": "Luca Faloni",
+    "score": 27
+  },
+  "Lucky Brand": {
+    "domain": "luckybrand.com",
+    "source": "clearbit",
+    "matched": "Lucky Brand",
+    "score": 27
+  },
+  "Lululemon": {
+    "domain": "lululemon.com",
+    "source": "clearbit",
+    "matched": "lululemon",
+    "score": 27
+  },
+  "Luminox": {
+    "domain": "luminox.com",
+    "source": "override"
+  },
+  "MB&F": {
+    "domain": "mbandf.com",
+    "source": "override"
+  },
+  "MVMT": {
+    "domain": "mvmt.com",
+    "source": "override"
+  },
+  "Mack Weldon": {
+    "domain": "mackweldon.com",
+    "source": "override"
+  },
+  "Mackage": {
+    "domain": "mackage.com",
+    "source": "clearbit",
+    "matched": "Mackage",
+    "score": 27
+  },
+  "Madewell": {
+    "domain": "madewell.com",
+    "source": "clearbit",
+    "matched": "Madewell",
+    "score": 27
+  },
+  "Magnanni": {
+    "domain": "magnanni.com",
+    "source": "clearbit",
+    "matched": "Magnanni",
+    "score": 27
+  },
+  "Maison Francis Kurkdjian": {
+    "domain": "franciskurkdjian.com",
+    "source": "override"
+  },
+  "Maison Margiela": {
+    "domain": "maisonmargiela.com",
+    "source": "override"
+  },
+  "Maison Margiela REPLICA": {
+    "domain": "maisonmargiela.com",
+    "source": "override"
+  },
+  "Mango Man": {
+    "domain": "mango.com",
+    "source": "corrected"
+  },
+  "Marathon": {
+    "domain": "marathonwatch.com",
+    "source": "override"
+  },
+  "Margaret Howell": {
+    "domain": "margarethowell.co.uk",
+    "source": "clearbit",
+    "matched": "Margaret Howell",
+    "score": 26
+  },
+  "Marine Layer": {
+    "domain": "marinelayer.com",
+    "source": "override"
+  },
+  "Massimo Dutti": {
+    "domain": "massimodutti.com",
+    "source": "override"
+  },
+  "Maurice Lacroix": {
+    "domain": "mauricelacroix.com",
+    "source": "override"
+  },
+  "Meermin": {
+    "domain": "meermin.com",
+    "source": "override"
+  },
+  "Memo Paris": {
+    "domain": "memoparis.com",
+    "source": "override"
+  },
+  "Michael Kors": {
+    "domain": "michaelkors.com",
+    "source": "override"
+  },
+  "Mido": {
+    "domain": "midowatches.com",
+    "source": "override"
+  },
+  "Mizzen+Main": {
+    "domain": "mizzenandmain.com",
+    "source": "override"
+  },
+  "Moncler": {
+    "domain": "moncler.com",
+    "source": "clearbit",
+    "matched": "Moncler",
+    "score": 27
+  },
+  "Mondaine": {
+    "domain": "mondaine.com",
+    "source": "override"
+  },
+  "Monta": {
+    "domain": "montawatch.com",
+    "source": "override"
+  },
+  "Montblanc": {
+    "domain": "montblanc.com",
+    "source": "override"
+  },
+  "MooRER": {
+    "domain": "moorer.it",
+    "source": "corrected"
+  },
+  "Moose Knuckles": {
+    "domain": "mooseknucklescanada.com",
+    "source": "override"
+  },
+  "Movado": {
+    "domain": "movado.com",
+    "source": "override"
+  },
+  "NN07": {
+    "domain": "nn07.com",
+    "source": "corrected"
+  },
+  "NOMOS Glashütte": {
+    "domain": "nomos-glashuette.com",
+    "source": "override"
+  },
+  "Nautica": {
+    "domain": "nautica.com",
+    "source": "clearbit",
+    "matched": "Nautica",
+    "score": 27
+  },
+  "Nautica Voyage": {
+    "domain": "nautica.com",
+    "source": "override"
+  },
+  "New Balance": {
+    "domain": "newbalance.com",
+    "source": "override"
+  },
+  "Nike": {
+    "domain": "nike.com",
+    "source": "clearbit",
+    "matched": "Nike",
+    "score": 27
+  },
+  "Nike (Entry)": {
+    "domain": "nike.com",
+    "source": "override"
+  },
+  "Nike (Premium)": {
+    "domain": "nike.com",
+    "source": "override"
+  },
+  "Nishane": {
+    "domain": "nishane.com",
+    "source": "override"
+  },
+  "Nixon": {
+    "domain": "nixon.com",
+    "source": "override"
+  },
+  "Noah": {
+    "domain": "noahny.com",
+    "source": "clearbit",
+    "matched": "Noah",
+    "score": 27
+  },
+  "Norse Projects": {
+    "domain": "norseprojects.com",
+    "source": "clearbit",
+    "matched": "NORSE PROJECTS",
+    "score": 27
+  },
+  "ON Running": {
+    "domain": "on.com",
+    "source": "override"
+  },
+  "Off-White": {
+    "domain": "off---white.com",
+    "source": "override"
+  },
+  "Officine Générale": {
+    "domain": "officinegenerale.com",
+    "source": "override"
+  },
+  "Old Navy": {
+    "domain": "oldnavy.gap.com",
+    "source": "override"
+  },
+  "Old Spice": {
+    "domain": "oldspice.com",
+    "source": "override"
+  },
+  "Omega": {
+    "domain": "omegawatches.com",
+    "source": "override"
+  },
+  "On Running": {
+    "domain": "on.com",
+    "source": "override"
+  },
+  "Orient": {
+    "domain": "orient-watch.com",
+    "source": "override"
+  },
+  "Oris": {
+    "domain": "oris.ch",
+    "source": "override"
+  },
+  "Orlebar Brown": {
+    "domain": "orlebarbrown.com",
+    "source": "override"
+  },
+  "Our Legacy": {
+    "domain": "ourlegacy.com",
+    "source": "clearbit",
+    "matched": "OUR LEGACY",
+    "score": 27
+  },
+  "Outdoor Voices": {
+    "domain": "outdoorvoices.com",
+    "source": "override"
+  },
+  "Outerknown": {
+    "domain": "outerknown.com",
+    "source": "override"
+  },
+  "PAIGE": {
+    "domain": "paige.com",
+    "source": "clearbit",
+    "matched": "PAIGE",
+    "score": 27
+  },
+  "PacSun": {
+    "domain": "pacsun.com",
+    "source": "corrected"
+  },
+  "Paco Rabanne": {
+    "domain": "pacorabanne.com",
+    "source": "override"
+  },
+  "Palm Angels": {
+    "domain": "palmangels.com",
+    "source": "override"
+  },
+  "Panerai": {
+    "domain": "panerai.com",
+    "source": "override"
+  },
+  "Paraboot": {
+    "domain": "paraboot.com",
+    "source": "override"
+  },
+  "Parajumpers": {
+    "domain": "parajumpers.it",
+    "source": "clearbit",
+    "matched": "Parajumpers",
+    "score": 26
+  },
+  "Parfums de Marly": {
+    "domain": "parfums-de-marly.com",
+    "source": "override"
+  },
+  "Patagonia": {
+    "domain": "patagonia.com",
+    "source": "clearbit",
+    "matched": "Patagonia",
+    "score": 27
+  },
+  "Patek Philippe": {
+    "domain": "patek.com",
+    "source": "override"
+  },
+  "Paul Smith": {
+    "domain": "paulsmith.com",
+    "source": "override"
+  },
+  "Pendleton": {
+    "domain": "pendleton-usa.com",
+    "source": "corrected"
+  },
+  "Penhaligon's": {
+    "domain": "penhaligons.com",
+    "source": "override"
+  },
+  "Perry Ellis": {
+    "domain": "perryellis.com",
+    "source": "clearbit",
+    "matched": "Perry Ellis",
+    "score": 27
+  },
+  "Peter Manning": {
+    "domain": "petermanningnyc.com",
+    "source": "override"
+  },
+  "Peter Millar": {
+    "domain": "petermillar.com",
+    "source": "override"
+  },
+  "Piaget": {
+    "domain": "piaget.com",
+    "source": "override"
+  },
+  "Playboy": {
+    "domain": "playboy.com",
+    "source": "override"
+  },
+  "Prada": {
+    "domain": "prada.com",
+    "source": "clearbit",
+    "matched": "Prada",
+    "score": 27
+  },
+  "Primark": {
+    "domain": "primark.com",
+    "source": "clearbit",
+    "matched": "Primark",
+    "score": 27
+  },
+  "Proper Cloth": {
+    "domain": "propercloth.com",
+    "source": "override"
+  },
+  "Psycho Bunny": {
+    "domain": "psychobunny.com",
+    "source": "override"
+  },
+  "Puma": {
+    "domain": "puma.com",
+    "source": "clearbit",
+    "matched": "Puma Se",
+    "score": 15
+  },
+  "Purple Brand": {
+    "domain": "purple-brand.com",
+    "source": "clearbit",
+    "matched": "PURPLE BRAND",
+    "score": 27
+  },
+  "Quince": {
+    "domain": "onequince.com",
+    "source": "corrected"
+  },
+  "R13": {
+    "domain": "r13.com",
+    "source": "corrected"
+  },
+  "RM Williams": {
+    "domain": "rmwilliams.com.au",
+    "source": "override"
+  },
+  "RRL": {
+    "domain": "ralphlauren.com",
+    "source": "corrected"
+  },
+  "Rado": {
+    "domain": "rado.com",
+    "source": "override"
+  },
+  "Rag & Bone": {
+    "domain": "rag-bone.com",
+    "source": "override"
+  },
+  "Rains": {
+    "domain": "rains.com",
+    "source": "clearbit",
+    "matched": "Rains",
+    "score": 27
+  },
+  "Ralph Lauren": {
+    "domain": "ralphlauren.com",
+    "source": "override"
+  },
+  "Ralph Lauren Polo": {
+    "domain": "ralphlauren.com",
+    "source": "override"
+  },
+  "Raymond Weil": {
+    "domain": "raymond-weil.com",
+    "source": "override"
+  },
+  "Red Wing": {
+    "domain": "redwingshoes.com",
+    "source": "override"
+  },
+  "Reebok": {
+    "domain": "reebok.com",
+    "source": "clearbit",
+    "matched": "Reebok",
+    "score": 27
+  },
+  "Reigning Champ": {
+    "domain": "reigningchamp.com",
+    "source": "override"
+  },
+  "Reiss": {
+    "domain": "reiss.com",
+    "source": "clearbit",
+    "matched": "Reiss",
+    "score": 27
+  },
+  "Rhone": {
+    "domain": "rhone.com",
+    "source": "override"
+  },
+  "Rhude": {
+    "domain": "rh-ude.com",
+    "source": "clearbit",
+    "matched": "RHUDE",
+    "score": 27
+  },
+  "Richard Mille": {
+    "domain": "richardmille.com",
+    "source": "override"
+  },
+  "Rick Owens": {
+    "domain": "rickowens.eu",
+    "source": "override"
+  },
+  "Robert Graham": {
+    "domain": "robertgraham.us",
+    "source": "override"
+  },
+  "Rodd & Gunn": {
+    "domain": "roddandgunn.com",
+    "source": "clearbit",
+    "matched": "Rodd & Gunn",
+    "score": 27
+  },
+  "Roja Parfums": {
+    "domain": "rojaparfums.com",
+    "source": "override"
+  },
+  "Rolex": {
+    "domain": "rolex.com",
+    "source": "override"
+  },
+  "Rowing Blazers": {
+    "domain": "rowingblazers.com",
+    "source": "override"
+  },
+  "STR8": {
+    "domain": "str8.com",
+    "source": "override"
+  },
+  "Sacai": {
+    "domain": "sacai.jp",
+    "source": "clearbit",
+    "matched": "sacai",
+    "score": 26
+  },
+  "Saint Laurent": {
+    "domain": "ysl.com",
+    "source": "override"
+  },
+  "Salomon": {
+    "domain": "salomon.com",
+    "source": "clearbit",
+    "matched": "Salomon",
+    "score": 27
+  },
+  "Salvatore Ferragamo": {
+    "domain": "ferragamo.com",
+    "source": "override"
+  },
+  "Sandro": {
+    "domain": "sandro-paris.com",
+    "source": "corrected"
+  },
+  "Santoni": {
+    "domain": "santonishoes.com",
+    "source": "clearbit",
+    "matched": "SANTONI",
+    "score": 27
+  },
+  "Save the Duck": {
+    "domain": "savetheduckusa.com",
+    "source": "clearbit",
+    "matched": "Save The Duck",
+    "score": 27
+  },
+  "Schott NYC": {
+    "domain": "schottnyc.com",
+    "source": "clearbit",
+    "matched": "Schott NYC",
+    "score": 27
+  },
+  "Scotch & Soda": {
+    "domain": "scotch-soda.com",
+    "source": "override"
+  },
+  "Seiko 5": {
+    "domain": "seikowatches.com",
+    "source": "override"
+  },
+  "Seiko Presage": {
+    "domain": "seikowatches.com",
+    "source": "override"
+  },
+  "Serge Lutens": {
+    "domain": "sergelutens.com",
+    "source": "override"
+  },
+  "Shein": {
+    "domain": "shein.com",
+    "source": "clearbit",
+    "matched": "SHEIN",
+    "score": 27
+  },
+  "Sinn": {
+    "domain": "sinn.de",
+    "source": "override"
+  },
+  "Skagen": {
+    "domain": "skagen.com",
+    "source": "override"
+  },
+  "Skechers": {
+    "domain": "skechers.com",
+    "source": "corrected"
+  },
+  "Snow Peak": {
+    "domain": "snowpeak.com",
+    "source": "clearbit",
+    "matched": "Snow Peak",
+    "score": 27
+  },
+  "Stefano Bemer": {
+    "domain": "stefanobemer.com",
+    "source": "override"
+  },
+  "Stetson": {
+    "domain": "stetson.com",
+    "source": "override"
+  },
+  "Steve Madden": {
+    "domain": "stevemadden.com",
+    "source": "override"
+  },
+  "Stone Island": {
+    "domain": "stoneisland.com",
+    "source": "override"
+  },
+  "Stowa": {
+    "domain": "stowa.de",
+    "source": "override"
+  },
+  "Stüssy": {
+    "domain": "stussy.com",
+    "source": "clearbit",
+    "matched": "Stüssy",
+    "score": 27
+  },
+  "Suitsupply": {
+    "domain": "suitsupply.com",
+    "source": "override"
+  },
+  "Sun + Stone": {
+    "domain": "macys.com",
+    "source": "override"
+  },
+  "Sunspel": {
+    "domain": "sunspel.com",
+    "source": "clearbit",
+    "matched": "Sunspel",
+    "score": 27
+  },
+  "Swatch": {
+    "domain": "swatch.com",
+    "source": "override"
+  },
+  "TAG Heuer": {
+    "domain": "tagheuer.com",
+    "source": "override"
+  },
+  "Target Goodfellow": {
+    "domain": "target.com",
+    "source": "override"
+  },
+  "Ted Baker": {
+    "domain": "tedbaker.com",
+    "source": "clearbit",
+    "matched": "Ted Baker",
+    "score": 27
+  },
+  "The Kooples": {
+    "domain": "thekooples.com",
+    "source": "override"
+  },
+  "The North Face": {
+    "domain": "thenorthface.com",
+    "source": "override"
+  },
+  "Theory": {
+    "domain": "theory.com",
+    "source": "clearbit",
+    "matched": "Theory",
+    "score": 27
+  },
+  "Thom Browne": {
+    "domain": "thombrowne.com",
+    "source": "override"
+  },
+  "Thursday Boots": {
+    "domain": "thursdayboots.com",
+    "source": "override"
+  },
+  "Timberland": {
+    "domain": "timberland.com",
+    "source": "clearbit",
+    "matched": "Timberland",
+    "score": 27
+  },
+  "Timex": {
+    "domain": "timex.com",
+    "source": "override"
+  },
+  "Tissot": {
+    "domain": "tissotwatches.com",
+    "source": "override"
+  },
+  "Tiziana Terenzi": {
+    "domain": "tizianaterenzi.com",
+    "source": "override"
+  },
+  "Tod's": {
+    "domain": "tods.com",
+    "source": "clearbit",
+    "matched": "Tod's",
+    "score": 27
+  },
+  "Todd Snyder": {
+    "domain": "toddsnyder.com",
+    "source": "override"
+  },
+  "Tom Ford": {
+    "domain": "tomford.com",
+    "source": "override"
+  },
+  "Tom Ford (Signature)": {
+    "domain": "tomford.com",
+    "source": "override"
+  },
+  "Tom Ford Private Blend": {
+    "domain": "tomford.com",
+    "source": "override"
+  },
+  "Tommy Hilfiger": {
+    "domain": "tommy.com",
+    "source": "override"
+  },
+  "Tracksmith": {
+    "domain": "tracksmith.com",
+    "source": "override"
+  },
+  "TravisMathew": {
+    "domain": "travismathew.com",
+    "source": "override"
+  },
+  "Tricker's": {
+    "domain": "trickers.com",
+    "source": "override"
+  },
+  "Trudon": {
+    "domain": "trudon.com",
+    "source": "override"
+  },
+  "True Religion": {
+    "domain": "truereligion.com",
+    "source": "override"
+  },
+  "Tudor": {
+    "domain": "tudorwatch.com",
+    "source": "override"
+  },
+  "Tutima": {
+    "domain": "tutima.com",
+    "source": "override"
+  },
+  "UGG": {
+    "domain": "ugg.com",
+    "source": "clearbit",
+    "matched": "UGG",
+    "score": 27
+  },
+  "UNTUCKit": {
+    "domain": "untuckit.com",
+    "source": "override"
+  },
+  "Under Armour": {
+    "domain": "underarmour.com",
+    "source": "override"
+  },
+  "Uniqlo": {
+    "domain": "uniqlo.com",
+    "source": "clearbit",
+    "matched": "UNIQLO",
+    "score": 27
+  },
+  "Urban Outfitters": {
+    "domain": "urbanoutfitters.com",
+    "source": "override"
+  },
+  "Vacheron Constantin": {
+    "domain": "vacheron-constantin.com",
+    "source": "override"
+  },
+  "Valentino": {
+    "domain": "valentino.com",
+    "source": "clearbit",
+    "matched": "Valentino",
+    "score": 27
+  },
+  "Vans": {
+    "domain": "vans.com",
+    "source": "clearbit",
+    "matched": "Vans",
+    "score": 27
+  },
+  "Veja": {
+    "domain": "veja-store.com",
+    "source": "corrected"
+  },
+  "Versace": {
+    "domain": "versace.com",
+    "source": "clearbit",
+    "matched": "Versace",
+    "score": 27
+  },
+  "Viberg": {
+    "domain": "viberg.com",
+    "source": "override"
+  },
+  "Victorinox": {
+    "domain": "victorinox.com",
+    "source": "override"
+  },
+  "Vilebrequin": {
+    "domain": "vilebrequin.com",
+    "source": "clearbit",
+    "matched": "Vilebrequin",
+    "score": 27
+  },
+  "Vince": {
+    "domain": "vince.com",
+    "source": "clearbit",
+    "matched": "Vince",
+    "score": 27
+  },
+  "Vineyard Vines": {
+    "domain": "vineyardvines.com",
+    "source": "override"
+  },
+  "Vuori": {
+    "domain": "vuoriclothing.com",
+    "source": "override"
+  },
+  "Woolrich": {
+    "domain": "woolrich.com",
+    "source": "clearbit",
+    "matched": "Woolrich",
+    "score": 27
+  },
+  "Wrangler": {
+    "domain": "wrangler.com",
+    "source": "clearbit",
+    "matched": "Wrangler",
+    "score": 27
+  },
+  "Xerjoff": {
+    "domain": "xerjoff.com",
+    "source": "override"
+  },
+  "Y-3": {
+    "domain": "y-3.com",
+    "source": "corrected"
+  },
+  "Yves Saint Laurent": {
+    "domain": "ysl.com",
+    "source": "override"
+  },
+  "Zadig & Voltaire": {
+    "domain": "zadig-et-voltaire.com",
+    "source": "override"
+  },
+  "Zara": {
+    "domain": "zara.com",
+    "source": "clearbit",
+    "matched": "ZARA",
+    "score": 27
+  },
+  "Zegna": {
+    "domain": "zegna.com",
+    "source": "corrected"
+  },
+  "Zenith": {
+    "domain": "zenith-watches.com",
+    "source": "override"
+  },
+  "Zodiac": {
+    "domain": "zodiacwatches.com",
+    "source": "override"
+  }
+}
