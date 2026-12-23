@@ -49,28 +49,18 @@ header p.intro{
   color:var(--fg2);line-height:1.6;text-align:center;
   font-weight:300;
 }
-.home-btn{
-  display:inline-flex;align-items:center;gap:.3rem;
-  font-family:'Outfit',sans-serif;font-size:.8rem;
-  color:var(--fg3);background:var(--bg2);border:1px solid var(--line);
-  padding:.35rem .75rem;border-radius:20px;cursor:pointer;
-  position:absolute;top:1.2rem;left:max(16px, env(safe-area-inset-left, 0px));
-  transition:background .2s, color .2s;
-}
-.home-btn:hover{background:var(--line);color:var(--fg);}
-
 /* Tier switcher inside burst view */
 .tier-switcher{
-  display:flex;gap:.35rem;padding:.3rem 0 .2rem;flex-wrap:wrap;align-items:center;
+  display:flex;gap:.4rem;padding:.4rem 0 .3rem;flex-wrap:wrap;align-items:center;
 }
 .tier-switcher .ts-label{
-  font-size:.75rem;color:var(--fg3);font-weight:400;margin-right:.25rem;
+  font-size:.8rem;color:var(--fg3);font-weight:400;margin-right:.3rem;
 }
 .tier-switcher .ts-btn{
-  font-family:'Outfit',sans-serif;font-size:.78rem;font-weight:500;
-  padding:.3rem .7rem;border-radius:16px;border:1.5px solid var(--line);
+  font-family:'Outfit',sans-serif;font-size:.85rem;font-weight:500;
+  padding:.45rem .9rem;border-radius:20px;border:1.5px solid var(--line);
   background:var(--bg);color:var(--fg2);cursor:pointer;
-  transition:all .2s;min-width:2rem;text-align:center;
+  transition:all .2s;min-width:2.2rem;text-align:center;
 }
 .tier-switcher .ts-btn:hover{border-color:var(--fg3);color:var(--fg);}
 .tier-switcher .ts-btn[aria-pressed="true"]{
@@ -81,6 +71,23 @@ header p.intro{
 .tier-switcher .ts-btn[data-tier="3"][aria-pressed="true"]{background:var(--t3);}
 .tier-switcher .ts-btn[data-tier="4"][aria-pressed="true"]{background:var(--t4);}
 .tier-switcher .ts-btn[data-tier="5"][aria-pressed="true"]{background:var(--t5);}
+.tier-switcher .ts-home{
+  font-family:'Outfit',sans-serif;font-size:.82rem;font-weight:500;
+  padding:.45rem 1rem;border-radius:20px;border:1.5px solid var(--line);
+  background:var(--bg2);color:var(--fg2);cursor:pointer;
+  transition:all .2s;margin-left:auto;
+}
+.tier-switcher .ts-home:hover{background:var(--line);color:var(--fg);}
+
+/* Brand tags in detail panel */
+.brand-tags{
+  display:flex;gap:.35rem;flex-wrap:wrap;padding:.4rem 0 .2rem;
+}
+.brand-tags .btag{
+  font-size:.72rem;font-weight:500;text-transform:uppercase;
+  letter-spacing:.04em;color:var(--fg2);
+  background:var(--bg2);padding:.25rem .6rem;border-radius:12px;
+}
 
 /* ── Guide tabs ── */
 .tabs{
@@ -130,7 +137,7 @@ header p.intro{
 }
 .bar{
   position:relative;display:flex;align-items:center;
-  justify-content:space-between;
+  justify-content:center;
   padding:.85rem 1.2rem;border-radius:var(--radius);
   border:none;cursor:pointer;
   font-family:'Outfit',sans-serif;
@@ -139,6 +146,7 @@ header p.intro{
              box-shadow .22s ease,filter .22s ease;
   overflow:hidden;
   min-height:56px;
+  flex-direction:column;gap:.15rem;text-align:center;
 }
 .bar::before{
   content:'';position:absolute;inset:0;
@@ -151,24 +159,24 @@ header p.intro{
   filter:brightness(1.08);
 }
 .bar:active{transform:scale(.99);}
-.bar .left{display:flex;align-items:center;gap:.7rem;}
+.bar .left{display:flex;align-items:center;justify-content:center;gap:.5rem;}
 .bar .tier-num{
   font-family:'Bricolage Grotesque',serif;
-  font-size:1.6rem;font-weight:700;opacity:.7;
+  font-size:1.4rem;font-weight:700;opacity:.7;
 }
 .bar .tier-name{
-  font-size:.88rem;font-weight:500;text-align:left;
+  font-size:.85rem;font-weight:500;text-align:center;
 }
-.bar .tier-price{font-size:.72rem;opacity:.7;font-weight:300;}
+.bar .tier-price{font-size:.7rem;opacity:.7;font-weight:300;}
 .bar .right{
-  font-size:.78rem;font-weight:400;opacity:.8;
+  font-size:.72rem;font-weight:400;opacity:.7;
   white-space:nowrap;
 }
-.t1{background:var(--t1);width:98%;}
-.t2{background:var(--t2);width:82%;}
-.t3{background:var(--t3);width:66%;}
-.t4{background:var(--t4);width:50%;}
-.t5{background:var(--t5);width:36%;}
+.t1{background:var(--t1);width:100%;}
+.t2{background:var(--t2);width:78%;}
+.t3{background:var(--t3);width:58%;}
+.t4{background:var(--t4);width:40%;}
+.t5{background:var(--t5);width:26%;}
 
 /* ── Burst container ── */
 .burst-section{
@@ -328,18 +336,17 @@ header p.intro{
 
 /* ── Responsive ── */
 @media(max-width:768px){
-  header{padding:2.5rem 0 1rem;}
+  header{padding:2rem 0 1rem;}
   header h1{font-size:1.8rem;}
   header p.sub{font-size:.82rem;}
   header p.intro{font-size:.82rem;margin-top:.6rem;}
-  .home-btn{font-size:.72rem;padding:.28rem .6rem;top:.8rem;}
   .tabs{gap:.35rem;padding:.5rem 0;}
   .tab{font-size:.78rem;padding:.42rem .9rem;}
   .search-wrap input{font-size:16px;padding:.65rem 1rem .65rem 2.4rem;}
   .pyramid-section{margin:1rem auto 1.5rem;}
-  .t1{width:100%!important;}.t2{width:92%!important;}
-  .t3{width:82%!important;}.t4{width:70%!important;}
-  .t5{width:56%!important;}
+  .t1{width:100%!important;}.t2{width:80%!important;}
+  .t3{width:62%!important;}.t4{width:46%!important;}
+  .t5{width:32%!important;}
   .bar{padding:.7rem 1rem;min-height:52px;border-radius:12px;}
   .bar .tier-num{font-size:1.3rem;}
   .bar .tier-name{font-size:.82rem;}
@@ -375,7 +382,7 @@ header p.intro{
 }
 @media(max-width:380px){
   .tiles{grid-template-columns:1fr;}
-  .t5{width:62%!important;}
+  .t5{width:36%!important;}
   .bar .tier-name{font-size:.76rem;}
   .bar .left{gap:.5rem;}
   header h1{font-size:1.5rem;}
@@ -383,7 +390,6 @@ header p.intro{
 </style>
 
 <header>
-  <button type="button" class="home-btn" id="home-btn" title="Reset to home">&#x2302; Home</button>
   <h1>Brand Hierarchy Pyramid</h1>
   <p class="sub">599 brands · 6 categories · Tap a tier to explore</p>
   <p class="intro">Men's style has hundreds of brands competing for attention, and the sheer volume makes it hard to navigate. This pyramid organizes them through the lens of brand positioning — not just by price, but by who each brand is built for, what it stands for, and how it differentiates from its competitors. Every tier reflects a distinct value proposition: functional, social, and psychological. Tap any tier to explore.</p>
@@ -490,7 +496,41 @@ function renderTierSwitcher(){
   $("tier-switcher").innerHTML = '<span class="ts-label">Tier:</span>' +
     g.tiers.map(t =>
       '<button type="button" class="ts-btn" data-tier="' + t.n + '" aria-pressed="' + (t.n === tier) + '">' + t.n + '</button>'
-    ).join("");
+    ).join("") +
+    '<button type="button" class="ts-home" id="ts-home-btn">&#x2302; Home</button>';
+}
+
+/* ── Brand association tags ── */
+function brandTags(b){
+  var tags = [];
+  if(b.tags) return b.tags;
+  /* Derive 2-4 quick association words from desc and known */
+  var src = (b.known + " " + b.desc).toLowerCase();
+  var pool = [
+    ["minimalist",/minimali/],["affordable",/afford|budget|cheap|inexpensive|value/],
+    ["luxury",/luxur|opulen/],["heritage",/heritage|legacy|historic|tradition/],
+    ["streetwear",/street|urban/],["athletic",/athlet|sport|gym|performance/],
+    ["preppy",/prep|ivy|collegiate/],["avant-garde",/avant|experiment|radical|conceptual/],
+    ["workwear",/workwear|durable|rugged|tough|indestructi/],["tailored",/tailor|suit|formal|bespoke/],
+    ["sustainable",/sustainab|eco|ethical|organic/],["trendy",/trend|fast.fashion|runway.to/],
+    ["understated",/understated|quiet|subtle|stealth/],["bold",/bold|loud|statement|maximal/],
+    ["Italian",/itali/],["Japanese",/japan/],["British",/brit|english|london/],
+    ["Scandinavian",/scandinav|nordic|swedish|danish|norwegian/],["French",/french|paris/],
+    ["American",/america/],["classic",/classic|timeless|iconic/],["modern",/modern|contemporary/],
+    ["premium",/premium|high.end|exceptional/],["casual",/casual|relaxed|laid.back|everyday/],
+    ["edgy",/edgy|rebel|punk|subvers/],["refined",/refine|polish|sophistic|elegant/],
+    ["functional",/function|technical|tech|utilit/],["artisanal",/artisan|handmade|handcraft|craft/],
+    ["disposable",/disposab|wear.once|temporary|toss/],["investment",/invest|consider|cherish/],
+    ["logo-driven",/logo|brand|visible/],["niche",/niche|connoisseur|whisper|cult/]
+  ];
+  pool.forEach(function(p){ if(p[1].test(src) && tags.length < 4) tags.push(p[0]); });
+  if(!tags.length){
+    if(b.tier <= 2) tags.push("everyday");
+    if(b.tier >= 4) tags.push("premium");
+    tags.push("established");
+  }
+  b.tags = tags;
+  return tags;
 }
 
 /* ── Burst open ── */
@@ -591,6 +631,7 @@ function showDetail(b){
   $("panel-content").innerHTML =
     '<div class="brand-name">' + flagsHTML(b.country) + ' ' + esc(b.name) + (b.star ? ' <span class="star">\u2605</span>' : '') + '</div>' +
     '<div class="brand-tier">Tier ' + b.tier + ' &middot; ' + esc(t.name) + ' &middot; ' + esc(t.price) + ' &middot; ' + esc(catName(b.cat)) + '</div>' +
+    '<div class="brand-tags">' + brandTags(b).map(function(tag){ return '<span class="btag">' + esc(tag) + '</span>'; }).join("") + '</div>' +
     '<div class="desc">' + esc(b.desc) + '</div>' +
     '<div class="meta-grid">' +
       '<div class="meta-item"><div class="label">Known For</div><div class="value">' + esc(b.known) + '</div></div>' +
@@ -628,18 +669,18 @@ $("pyramid").addEventListener("click", e => {
 
 $("back").addEventListener("click", closeBurst);
 
-$("home-btn").addEventListener("click", () => {
-  guideId = "clothing"; tier = 0; cat = "all"; query = ""; $("search").value = "";
-  renderTabs(); renderPyramid();
-  if($("burst").classList.contains("open")){
+$("tier-switcher").addEventListener("click", e => {
+  /* Home button */
+  if(e.target.closest(".ts-home")){
+    tier = 0; cat = "all"; query = ""; $("search").value = "";
+    renderPyramid();
     $("burst").classList.remove("open");
     $("pyramid").classList.remove("hidden");
+    closeDetail();
+    window.scrollTo({top:0, behavior:"smooth"});
+    return;
   }
-  closeDetail();
-  window.scrollTo({top:0, behavior:"smooth"});
-});
-
-$("tier-switcher").addEventListener("click", e => {
+  /* Tier buttons */
   const btn = e.target.closest(".ts-btn");
   if(!btn) return;
   const n = +btn.dataset.tier;
