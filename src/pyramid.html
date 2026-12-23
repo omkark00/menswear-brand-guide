@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Click a tier of the pyramid and the brands pop open, each with its logo and country flag.">
+<meta name="description" content="Click a tier of the pyramid and the brands pop open, each with its country flag.">
 <title>Men's Brand Pyramid</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,7 +84,6 @@ h1 em{font-style:normal;background:linear-gradient(135deg,var(--t3),var(--t5),va
 .bnode.pop{animation:pop .42s cubic-bezier(.34,1.56,.64,1) forwards}
 .bnode:hover{background:var(--card-h);border-color:var(--fg3)}
 .bmeta{display:inline-flex;align-items:center;gap:7px;text-align:left;min-width:0}
-.logo{display:block;height:40px;width:auto;max-width:160px;object-fit:contain;object-position:right center;flex:0 0 auto;background:transparent}
 .flag{width:18px;height:13px;object-fit:cover;border-radius:2px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(15,23,42,.12)}
 .flags{display:inline-flex;align-items:center;gap:3px}
 .star{color:var(--t3);font-size:12px}
@@ -99,7 +98,6 @@ h1 em{font-style:normal;background:linear-gradient(135deg,var(--t3),var(--t5),va
 .overlay.show .panel{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
 .x{position:absolute;top:12px;right:12px;width:32px;height:32px;border:0;border-radius:8px;background:var(--bg2);color:var(--fg2)}
 .dhead{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-right:28px}
-.dhead .logo{height:80px;width:auto;max-width:220px}
 .dhead h2{font:800 28px/1.05 var(--fd);letter-spacing:-.03em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .dhead .flag{width:22px;height:16px}
 .block{margin-top:12px;padding:12px;border-radius:10px;background:var(--bg2)}
@@ -173,11 +171,6 @@ function flagsHTML(country){
   return `<span class="flags">${codes.map(code => `<img class="flag" alt="" src="assets/flags/${code}.png?v=6">`).join("")}</span>`;
 }
 function countryText(country){ return countryLabels(country).join(" / "); }
-function logoHTML(name){
-  const file = ASSETS.logos && ASSETS.logos[name];
-  if (!file) return "";
-  return `<img class="logo" alt="" loading="lazy" src="assets/logos/${esc(file)}?v=6">`;
-}
 function catName(code){ const c = guide().cats.find(x => x.id === code); return c ? c.name : code; }
 function tierOf(n){ return guide().tiers.find(t => t.n === n); }
 function matches(b, q){
@@ -193,7 +186,7 @@ function renderHero(){
   const g = guide();
   $("hero").innerHTML = `<div class="kicker">${g.brands.length} brands · 5 tiers</div>
     <h1>The <em>${esc(g.label.toLowerCase())}</em> pyramid</h1>
-    <p class="lede">Click a tier and the brands pop open. Each one shows its logo and country flag.</p>
+    <p class="lede">Click a tier and the brands pop open. Each one shows its country flag.</p>
     <p class="legend">★ = personal pick</p>`;
   $("frontSearch").placeholder = "Search " + g.label.toLowerCase();
 }
@@ -217,7 +210,7 @@ function brandButton(b, i){
   btn.dataset.name = b.name.toLowerCase();
   btn.dataset.cat = b.cat;
   btn.style.animationDelay = Math.min(i * 28, 700) + "ms";
-  btn.innerHTML = `<span class="bmeta">${flagsHTML(b.country)}<span>${esc(b.name)}</span>${b.star ? '<span class="star">★</span>' : ""}</span>${logoHTML(b.name)}`;
+  btn.innerHTML = `<span class="bmeta">${flagsHTML(b.country)}<span>${esc(b.name)}</span>${b.star ? '<span class="star">★</span>' : ""}</span>`;
   requestAnimationFrame(() => requestAnimationFrame(() => btn.classList.add("pop")));
   return btn;
 }
@@ -285,7 +278,7 @@ function showDetail(id){
       <div class="kicker">${esc(guide().label)} · ${esc(catName(b.cat))}</div>
       <h2 id="dName">${flagsHTML(b.country)}<span>${esc(b.name)}${b.star ? " ★" : ""}</span></h2>
       <div class="price">Tier ${b.tier} · ${esc(t.name)} · ${esc(t.price)} · ${esc(countryText(b.country))}</div>
-    </div>${logoHTML(b.name)}</div>
+    </div></div>
     <div class="block"><h3>The read</h3><p>${esc(b.desc)}</p></div>
     <div class="block"><h3>Known for</h3><p>${esc(b.known)}</p></div>
     <div class="block"><h3>Points of parity</h3><p>${esc(b.pop)}</p></div>
