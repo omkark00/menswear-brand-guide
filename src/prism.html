@@ -58,9 +58,9 @@ header p.intro{
 }
 .tier-switcher .ts-btn{
   font-family:'Outfit',sans-serif;font-size:.85rem;font-weight:500;
-  padding:.45rem .9rem;border-radius:20px;border:1.5px solid var(--line);
+  padding:.45rem 1.3rem;border-radius:20px;border:1.5px solid var(--line);
   background:var(--bg);color:var(--fg2);cursor:pointer;
-  transition:all .2s;min-width:2.2rem;text-align:center;
+  transition:all .2s;min-width:2.6rem;text-align:center;
 }
 .tier-switcher .ts-btn:hover{border-color:var(--fg3);color:var(--fg);}
 .tier-switcher .ts-btn[aria-pressed="true"]{
@@ -91,14 +91,26 @@ header p.intro{
 
 /* ── Guide tabs ── */
 .tabs{
-  display:flex;justify-content:center;gap:.5rem;
-  padding:.75rem 0;flex-wrap:wrap;
+  display:flex;flex-direction:column;align-items:center;gap:.35rem;
+  padding:.75rem 0;
+}
+.tab-row{
+  display:flex;justify-content:center;align-items:center;gap:.45rem;flex-wrap:wrap;
+}
+.tab-section-label{
+  font-family:'Outfit',sans-serif;font-size:.68rem;font-weight:400;
+  color:var(--fg3);text-transform:uppercase;letter-spacing:.08em;
+  margin-right:.15rem;
 }
 .tab{
   font-family:'Outfit',sans-serif;font-size:.82rem;font-weight:500;
   padding:.45rem 1.1rem;border-radius:99px;border:none;cursor:pointer;
   background:var(--bg2);color:var(--fg2);
   transition:all .25s ease;
+}
+.tab.tab-primary{
+  font-size:.95rem;font-weight:600;
+  padding:.6rem 2.2rem;
 }
 .tab[aria-pressed="true"]{
   background:var(--fg);color:var(--bg);
@@ -340,8 +352,11 @@ header p.intro{
   header h1{font-size:1.8rem;}
   header p.sub{font-size:.82rem;}
   header p.intro{font-size:.82rem;margin-top:.6rem;}
-  .tabs{gap:.35rem;padding:.5rem 0;}
+  .tabs{gap:.3rem;padding:.5rem 0;}
+  .tab-row{gap:.35rem;}
   .tab{font-size:.78rem;padding:.42rem .9rem;}
+  .tab.tab-primary{font-size:.88rem;padding:.5rem 1.8rem;}
+  .tab-section-label{font-size:.62rem;}
   .search-wrap input{font-size:16px;padding:.65rem 1rem .65rem 2.4rem;}
   .pyramid-section{margin:1rem auto 1.5rem;}
   .t1{width:100%!important;}.t2{width:80%!important;}
@@ -392,7 +407,7 @@ header p.intro{
 <header>
   <h1>Brand Hierarchy Pyramid</h1>
   <p class="sub">599 brands · 6 categories · Tap a tier to explore</p>
-  <p class="intro">Men's style has hundreds of brands competing for attention, and the sheer volume makes it hard to navigate. This pyramid organizes them through the lens of brand positioning — not just by price, but by who each brand is built for, what it stands for, and how it differentiates from its competitors. Every tier reflects a distinct value proposition: functional, social, and psychological. Tap any tier to explore.</p>
+  <p class="intro">Men's style has hundreds of brands competing for attention, and the sheer volume makes it hard to navigate. This pyramid organizes them through the lens of brand positioning — a marketing student's approach to understanding how every brand is structured, who it targets, and why it's priced the way it is. Beyond price, every tier reflects a distinct value proposition: functional, social, and psychological. Tap any tier to explore.</p>
 </header>
 
 <div class="tabs" id="tabs"></div>
@@ -468,11 +483,25 @@ function visibleBrands(){
 }
 
 /* ── Render tabs ── */
+function tabBtn(g, primary){
+  return '<button type="button" class="tab' + (primary ? ' tab-primary' : '') + '" data-guide="' + g.id + '" aria-pressed="' + (g.id === guideId) + '">' +
+    esc(g.label) + ' ' + g.brands.length + '</button>';
+}
 function renderTabs(){
-  $("tabs").innerHTML = GUIDES.map(g =>
-    '<button type="button" class="tab" data-guide="' + g.id + '" aria-pressed="' + (g.id === guideId) + '">' +
-    esc(g.label) + ' ' + g.brands.length + '</button>'
-  ).join("");
+  var gMap = {};
+  GUIDES.forEach(function(g){ gMap[g.id] = g; });
+  var accessories = ["watches","fragrances","shoes","eyewear"].filter(function(id){ return gMap[id]; });
+  var seasonal = ["winter_wear"].filter(function(id){ return gMap[id]; });
+  var html = '';
+  /* Clothing — big primary pill */
+  if(gMap.clothing) html += '<div class="tab-row">' + tabBtn(gMap.clothing, true) + '</div>';
+  /* Accessories row */
+  if(accessories.length) html += '<div class="tab-row"><span class="tab-section-label">Accessories</span>' +
+    accessories.map(function(id){ return tabBtn(gMap[id], false); }).join("") + '</div>';
+  /* Seasonal row */
+  if(seasonal.length) html += '<div class="tab-row"><span class="tab-section-label">Seasonal</span>' +
+    seasonal.map(function(id){ return tabBtn(gMap[id], false); }).join("") + '</div>';
+  $("tabs").innerHTML = html;
 }
 
 /* ── Render pyramid ── */
@@ -497,7 +526,7 @@ function renderTierSwitcher(){
     g.tiers.map(t =>
       '<button type="button" class="ts-btn" data-tier="' + t.n + '" aria-pressed="' + (t.n === tier) + '">' + t.n + '</button>'
     ).join("") +
-    '<button type="button" class="ts-home" id="ts-home-btn">&#x2302; Home</button>';
+    '<button type="button" class="ts-home" id="ts-home-btn">\uD83C\uDFE0 Home</button>';
 }
 
 /* ── Brand association tags ── */
