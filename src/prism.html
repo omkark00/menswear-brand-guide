@@ -44,6 +44,43 @@ header p.sub{
   font-size:.95rem;color:var(--fg2);margin-top:.35rem;
   font-weight:300;letter-spacing:.02em;
 }
+header p.intro{
+  max-width:680px;margin:.8rem auto 0;font-size:.88rem;
+  color:var(--fg2);line-height:1.6;text-align:center;
+  font-weight:300;
+}
+.home-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  font-family:'Outfit',sans-serif;font-size:.8rem;
+  color:var(--fg3);background:var(--bg2);border:1px solid var(--line);
+  padding:.35rem .75rem;border-radius:20px;cursor:pointer;
+  position:absolute;top:1.2rem;left:max(16px, env(safe-area-inset-left, 0px));
+  transition:background .2s, color .2s;
+}
+.home-btn:hover{background:var(--line);color:var(--fg);}
+
+/* Tier switcher inside burst view */
+.tier-switcher{
+  display:flex;gap:.35rem;padding:.3rem 0 .2rem;flex-wrap:wrap;align-items:center;
+}
+.tier-switcher .ts-label{
+  font-size:.75rem;color:var(--fg3);font-weight:400;margin-right:.25rem;
+}
+.tier-switcher .ts-btn{
+  font-family:'Outfit',sans-serif;font-size:.78rem;font-weight:500;
+  padding:.3rem .7rem;border-radius:16px;border:1.5px solid var(--line);
+  background:var(--bg);color:var(--fg2);cursor:pointer;
+  transition:all .2s;min-width:2rem;text-align:center;
+}
+.tier-switcher .ts-btn:hover{border-color:var(--fg3);color:var(--fg);}
+.tier-switcher .ts-btn[aria-pressed="true"]{
+  color:#fff;border-color:transparent;font-weight:600;
+}
+.tier-switcher .ts-btn[data-tier="1"][aria-pressed="true"]{background:var(--t1);}
+.tier-switcher .ts-btn[data-tier="2"][aria-pressed="true"]{background:var(--t2);}
+.tier-switcher .ts-btn[data-tier="3"][aria-pressed="true"]{background:var(--t3);}
+.tier-switcher .ts-btn[data-tier="4"][aria-pressed="true"]{background:var(--t4);}
+.tier-switcher .ts-btn[data-tier="5"][aria-pressed="true"]{background:var(--t5);}
 
 /* ── Guide tabs ── */
 .tabs{
@@ -291,9 +328,11 @@ header p.sub{
 
 /* ── Responsive ── */
 @media(max-width:768px){
-  header{padding:2rem 0 1rem;}
+  header{padding:2.5rem 0 1rem;}
   header h1{font-size:1.8rem;}
   header p.sub{font-size:.82rem;}
+  header p.intro{font-size:.82rem;margin-top:.6rem;}
+  .home-btn{font-size:.72rem;padding:.28rem .6rem;top:.8rem;}
   .tabs{gap:.35rem;padding:.5rem 0;}
   .tab{font-size:.78rem;padding:.42rem .9rem;}
   .search-wrap input{font-size:16px;padding:.65rem 1rem .65rem 2.4rem;}
@@ -344,8 +383,10 @@ header p.sub{
 </style>
 
 <header>
+  <button type="button" class="home-btn" id="home-btn" title="Reset to home">&#x2302; Home</button>
   <h1>Brand Hierarchy Pyramid</h1>
   <p class="sub">599 brands · 6 categories · Tap a tier to explore</p>
+  <p class="intro">Men's style has hundreds of brands competing for attention, and the sheer volume makes it hard to navigate. This pyramid organizes them through the lens of brand positioning — not just by price, but by who each brand is built for, what it stands for, and how it differentiates from its competitors. Every tier reflects a distinct value proposition: functional, social, and psychological. Tap any tier to explore.</p>
 </header>
 
 <div class="tabs" id="tabs"></div>
@@ -365,6 +406,7 @@ header p.sub{
     <h2 id="burst-title"></h2>
     <span class="count" id="burst-count"></span>
   </div>
+  <div class="tier-switcher" id="tier-switcher"></div>
   <div class="tier-note" id="tier-note"></div>
   <div class="pills" id="pills"></div>
   <div class="tiles" id="tiles"></div>
@@ -441,6 +483,16 @@ function renderPyramid(){
   }).join("");
 }
 
+/* ── Tier switcher ── */
+function renderTierSwitcher(){
+  if(!tier){ $("tier-switcher").innerHTML = ""; return; }
+  const g = guide();
+  $("tier-switcher").innerHTML = '<span class="ts-label">Tier:</span>' +
+    g.tiers.map(t =>
+      '<button type="button" class="ts-btn" data-tier="' + t.n + '" aria-pressed="' + (t.n === tier) + '">' + t.n + '</button>'
+    ).join("");
+}
+
 /* ── Burst open ── */
 function openBurst(n){
   if(closing) return;
@@ -450,6 +502,7 @@ function openBurst(n){
   $("tier-note").innerHTML = t.note;
   $("tier-note").style.display = "";
   $("burst").style.setProperty("--tier-color", tierColor(n));
+  renderTierSwitcher();
   renderPills();
   paintTiles(true);
   $("pyramid").classList.add("hidden");
@@ -574,6 +627,33 @@ $("pyramid").addEventListener("click", e => {
 });
 
 $("back").addEventListener("click", closeBurst);
+
+$("home-btn").addEventListener("click", () => {
+  guideId = "clothing"; tier = 0; cat = "all"; query = ""; $("search").value = "";
+  renderTabs(); renderPyramid();
+  if($("burst").classList.contains("open")){
+    $("burst").classList.remove("open");
+    $("pyramid").classList.remove("hidden");
+  }
+  closeDetail();
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+$("tier-switcher").addEventListener("click", e => {
+  const btn = e.target.closest(".ts-btn");
+  if(!btn) return;
+  const n = +btn.dataset.tier;
+  if(n === tier) return;
+  tier = n;
+  const t = tierOf(n);
+  $("burst-title").textContent = "Tier " + n + " — " + t.name;
+  $("tier-note").innerHTML = t.note;
+  $("tier-note").style.display = "";
+  $("burst").style.setProperty("--tier-color", tierColor(n));
+  renderTierSwitcher();
+  renderPills();
+  paintTiles(true);
+});
 
 $("pills").addEventListener("click", e => {
   const btn = e.target.closest(".pill");
