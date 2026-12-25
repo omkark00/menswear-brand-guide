@@ -466,132 +466,156 @@ header p.intro{
 .nf-label{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--fg3);margin-bottom:1px;}
 .nf-val{font-size:.8rem;color:var(--fg);line-height:1.4;}
 
-/* ── Department Store Reference ── */
-.dept-btn-wrap{
-  text-align:center;padding:.6rem 0 0;
-}
-.dept-btn{
-  font-family:'Outfit',sans-serif;font-size:.82rem;font-weight:600;
-  padding:.5rem 1.4rem;border-radius:99px;border:1.5px solid var(--accent);
-  background:transparent;color:var(--accent);cursor:pointer;
-  transition:all .25s ease;letter-spacing:.01em;
-}
-.dept-btn:hover{background:var(--accent);color:#fff;}
-.dept-btn[aria-pressed="true"]{background:var(--accent);color:#fff;}
 
-.dept-section{
-  display:none;padding:1rem 0 2rem;
+/* ── Department Store Page ── */
+.dept-page{
+  display:none;padding:0 0 2rem;
 }
-.dept-section.open{display:block;}
-.dept-back{
+.dept-page.open{display:block;}
+.dept-page-header{
+  text-align:center;padding:2rem 0 1rem;
+}
+.dept-page-header h1{
+  font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(1.6rem,4vw,2.2rem);
+  font-weight:800;color:var(--fg);margin:0 0 .3rem;
+}
+.dept-page-header .dept-sub{
+  font-family:'Outfit',sans-serif;font-size:.85rem;color:var(--fg3);margin:0 0 .8rem;
+}
+.dept-page-header .dept-intro{
+  font-family:'Outfit',sans-serif;font-size:.88rem;color:var(--fg2);
+  line-height:1.65;max-width:640px;margin:0 auto;
+}
+.dept-home-btn{
   font-family:'Outfit',sans-serif;font-size:.85rem;font-weight:500;
   background:none;border:none;color:var(--accent);cursor:pointer;
-  padding:.3rem 0;margin-bottom:1rem;
+  padding:.5rem 0;display:block;margin:0 auto;
 }
-.dept-back:hover{text-decoration:underline;}
-.dept-intro{
-  font-family:'Outfit',sans-serif;font-size:.88rem;color:var(--fg2);
-  line-height:1.65;max-width:680px;margin:0 auto 1.5rem;text-align:center;
-}
-.dept-pyramid{
+.dept-home-btn:hover{text-decoration:underline;}
+
+/* Dept pyramid */
+.dept-pyr{
   display:flex;flex-direction:column;align-items:center;gap:0;
-  max-width:600px;margin:0 auto 2rem;
+  max-width:550px;margin:1rem auto 1.5rem;
 }
-.dept-bar{
-  display:flex;align-items:center;justify-content:center;gap:.5rem;
-  padding:.7rem 1rem;border:none;cursor:pointer;
+.dept-pyr-bar{
+  display:flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1rem;border:none;cursor:pointer;
   font-family:'Outfit',sans-serif;font-weight:600;font-size:.85rem;
   color:#fff;transition:all .25s;text-align:center;
   border-radius:4px;margin-bottom:3px;
 }
-.dept-bar:hover{opacity:.88;transform:scale(1.02);}
-.dept-bar.dt5{background:#8B6AAF;width:40%;}
-.dept-bar.dt4{background:#C49A5C;width:55%;}
-.dept-bar.dt3{background:#7B9EA8;width:70%;}
-.dept-bar.dt2{background:#A69B8C;width:85%;}
-.dept-bar.dt1{background:var(--fg3);width:100%;}
-.dept-bar .dept-tier-num{
-  font-size:.7rem;font-weight:400;opacity:.8;margin-right:.2rem;
+.dept-pyr-bar:hover{opacity:.85;transform:scale(1.02);}
+.dept-pyr-bar.dp5{background:#8B6AAF;width:35%;}
+.dept-pyr-bar.dp4{background:#C49A5C;width:50%;}
+.dept-pyr-bar.dp3{background:#7B9EA8;width:65%;}
+.dept-pyr-bar.dp2{background:#A69B8C;width:80%;}
+.dept-pyr-bar.dp1{background:var(--fg3);width:95%;}
+.dept-pyr-bar .dp-num{font-size:.7rem;font-weight:400;opacity:.75;margin-right:.15rem;}
+
+/* Dept burst (tile view after clicking a tier) */
+.dept-burst{display:none;}
+.dept-burst.open{display:block;}
+.dept-burst-header{
+  display:flex;align-items:center;gap:.7rem;padding:.8rem 0 .3rem;
+}
+.dept-burst-header .dept-burst-back{
+  font-family:'Outfit',sans-serif;font-size:.85rem;font-weight:500;
+  background:none;border:none;color:var(--accent);cursor:pointer;padding:0;
+}
+.dept-burst-header .dept-burst-back:hover{text-decoration:underline;}
+.dept-burst-header h2{
+  font-family:'Bricolage Grotesque',sans-serif;font-size:1.25rem;
+  font-weight:700;color:var(--fg);margin:0;
+}
+.dept-burst-note{
+  font-family:'Outfit',sans-serif;font-size:.82rem;color:var(--fg2);
+  line-height:1.5;margin-bottom:1rem;
 }
 
-/* Sub-sections for dept stores */
-.dept-subsections{
-  max-width:800px;margin:0 auto;
+/* Dept tiles — same style as brand tiles */
+.dept-tiles{
+  display:grid;grid-template-columns:1fr;gap:8px;
+  padding:.5rem 0 1.5rem;
 }
-.dept-subsection{
-  margin-bottom:2rem;
+.dept-tile{
+  background:var(--card);border:1.5px solid var(--line);
+  border-radius:var(--radius);padding:.9rem 1rem;
+  cursor:pointer;transition:all .2s;
 }
-.dept-subsection h3{
-  font-family:'Bricolage Grotesque',sans-serif;font-size:1.1rem;
-  font-weight:700;color:var(--fg);margin-bottom:.6rem;
-  padding-bottom:.4rem;border-bottom:1.5px solid var(--line);
-}
-.dept-subsection p.dept-note{
-  font-family:'Outfit',sans-serif;font-size:.82rem;color:var(--fg3);
-  margin-bottom:.8rem;line-height:1.5;
-}
-.dept-cards{
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
-  gap:10px;
-}
-.dept-card{
-  background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);
-  padding:.9rem 1rem;transition:all .2s;
-}
-.dept-card:hover{border-color:var(--fg3);transform:translateY(-2px);}
-.dept-card .dc-name{
+.dept-tile:hover{border-color:var(--fg3);}
+.dept-tile .dt-name{
   font-family:'Bricolage Grotesque',sans-serif;font-size:.95rem;
-  font-weight:700;color:var(--fg);margin-bottom:.2rem;
+  font-weight:700;color:var(--fg);display:flex;align-items:center;gap:.35rem;
 }
-.dept-card .dc-flag{margin-right:.3rem;}
-.dept-card .dc-flag img.emoji{height:1em;width:1em;margin:0;vertical-align:-0.1em;}
-.dept-card .dc-tier{
-  font-family:'Outfit',sans-serif;font-size:.72rem;font-weight:600;
-  text-transform:uppercase;letter-spacing:.05em;
-  padding:.15rem .5rem;border-radius:10px;display:inline-block;
-  margin-bottom:.35rem;
+.dept-tile .dt-name .flag-emoji img.emoji{height:1em;width:1em;margin:0;vertical-align:-0.1em;}
+.dept-tile .dt-known{
+  font-family:'Outfit',sans-serif;font-size:.78rem;color:var(--fg3);
+  margin-top:.15rem;font-style:italic;
 }
-.dept-card .dc-tier.dct5{background:rgba(139,106,175,.15);color:#8B6AAF;}
-.dept-card .dc-tier.dct4{background:rgba(196,154,92,.15);color:#C49A5C;}
-.dept-card .dc-tier.dct3{background:rgba(123,158,168,.15);color:#7B9EA8;}
-.dept-card .dc-tier.dct2{background:rgba(166,155,140,.15);color:#A69B8C;}
-.dept-card .dc-tier.dct1{background:rgba(156,149,138,.15);color:var(--fg3);}
-.dept-card .dc-desc{
-  font-family:'Outfit',sans-serif;font-size:.8rem;color:var(--fg2);
-  line-height:1.5;
+.dept-tile .dt-desc{
+  font-family:'Outfit',sans-serif;font-size:.82rem;color:var(--fg2);
+  line-height:1.5;margin-top:.35rem;
 }
-.dept-card .dc-brands{
+.dept-tile .dt-meta{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem;
+}
+.dept-tile .dt-tag{
+  font-family:'Outfit',sans-serif;font-size:.7rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.04em;
+  padding:.2rem .55rem;border-radius:10px;
+}
+.dept-tile .dt-tag.dtg5{background:rgba(139,106,175,.12);color:#8B6AAF;}
+.dept-tile .dt-tag.dtg4{background:rgba(196,154,92,.12);color:#C49A5C;}
+.dept-tile .dt-tag.dtg3{background:rgba(123,158,168,.12);color:#7B9EA8;}
+.dept-tile .dt-tag.dtg2{background:rgba(166,155,140,.12);color:#A69B8C;}
+.dept-tile .dt-tag.dtg1{background:rgba(156,149,138,.12);color:var(--fg3);}
+.dept-tile .dt-tag.dtg-off{background:rgba(196,93,62,.1);color:var(--accent);}
+.dept-tile .dt-tag.dtg-intl{background:rgba(123,158,168,.12);color:#7B9EA8;}
+.dept-tile .dt-tag.dtg-multi{background:rgba(139,106,175,.12);color:#8B6AAF;}
+
+/* Dept section switcher */
+.dept-sections{
+  display:flex;gap:.4rem;flex-wrap:wrap;justify-content:center;
+  padding:.5rem 0 1rem;
+}
+.dept-sec-btn{
+  font-family:'Outfit',sans-serif;font-size:.8rem;font-weight:500;
+  padding:.4rem 1rem;border-radius:20px;border:1.5px solid var(--line);
+  background:var(--bg);color:var(--fg2);cursor:pointer;transition:all .2s;
+}
+.dept-sec-btn:hover{border-color:var(--fg3);color:var(--fg);}
+.dept-sec-btn[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg);}
+
+/* Dept detail overlay — reuse existing panel */
+.dept-tile .dt-brands{
   font-family:'Outfit',sans-serif;font-size:.75rem;color:var(--fg3);
   margin-top:.4rem;line-height:1.4;
 }
-.dept-card .dc-brands strong{color:var(--fg2);font-weight:600;}
+.dept-tile .dt-brands strong{color:var(--fg2);font-weight:600;}
 
-/* Dept store detail view (when clicking a pyramid tier) */
-.dept-tier-detail{
-  max-width:800px;margin:0 auto;
+/* Tab button for dept stores */
+.tab-dept{
+  font-family:'Outfit',sans-serif;font-size:.82rem;font-weight:600;
+  padding:.45rem 1.1rem;border-radius:99px;border:1.5px solid var(--accent);
+  background:transparent;color:var(--accent);cursor:pointer;
+  transition:all .25s ease;letter-spacing:.01em;
 }
-.dept-tier-title{
-  font-family:'Bricolage Grotesque',sans-serif;font-size:1.3rem;
-  font-weight:700;color:var(--fg);margin-bottom:.3rem;text-align:center;
-}
-.dept-tier-desc{
-  font-family:'Outfit',sans-serif;font-size:.85rem;color:var(--fg2);
-  text-align:center;margin-bottom:1.2rem;line-height:1.5;
-}
+.tab-dept:hover{background:var(--accent);color:#fff;}
+.tab-dept[aria-pressed="true"]{background:var(--accent);color:#fff;}
 
 @media(max-width:768px){
-  .dept-cards{grid-template-columns:1fr;}
-  .dept-bar{font-size:.78rem;padding:.6rem .8rem;}
-  .dept-bar.dt5{width:55%;}
-  .dept-bar.dt4{width:65%;}
-  .dept-bar.dt3{width:78%;}
-  .dept-bar.dt2{width:90%;}
+  .dept-pyr-bar{font-size:.78rem;padding:.6rem .8rem;}
+  .dept-pyr-bar.dp5{width:50%;}
+  .dept-pyr-bar.dp4{width:62%;}
+  .dept-pyr-bar.dp3{width:75%;}
+  .dept-pyr-bar.dp2{width:88%;}
 }
 @media(min-width:769px){
-  .dept-section{max-width:900px;margin:0 auto;}
-  .dept-intro{font-size:.9rem;}
-  .dept-cards{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;}
-  .dept-card:hover{transform:translateY(-4px);box-shadow:0 4px 20px rgba(26,24,22,.1);}
+  .dept-page-header{padding:3rem 0 1.5rem;}
+  .dept-page-header h1{font-size:clamp(2rem,4vw,2.8rem);}
+  .dept-tiles{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;}
+  .dept-tile:hover{transform:translateY(-4px);box-shadow:0 4px 20px rgba(26,24,22,.1);}
 }
 </style>
 
@@ -602,11 +626,6 @@ header p.intro{
 </header>
 
 <div class="tabs" id="tabs"></div>
-
-<div class="dept-btn-wrap" id="dept-btn-wrap">
-  <button type="button" class="dept-btn" id="dept-toggle" aria-pressed="false">&#x1F3EC; Department Stores</button>
-</div>
-
 
 <section class="pyramid-section">
   <div class="pyramid" id="pyramid"></div>
@@ -630,14 +649,29 @@ header p.intro{
 </div>
 
 
-<section class="dept-section" id="dept-section">
-  <button type="button" class="dept-back" id="dept-back">&#x2190; Back to Brands</button>
-  <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-size:1.5rem;font-weight:800;text-align:center;color:var(--fg);margin-bottom:.3rem;">Department Store Hierarchy</h2>
-  <p class="dept-intro">Department stores are one of the most important distribution channels for menswear — they're aggregators that carry 70–80% of major brands at each tier under one roof. Understanding their hierarchy helps you know where to shop and what to expect.</p>
 
-  <div class="dept-pyramid" id="dept-pyramid"></div>
 
-  <div id="dept-content"></div>
+
+<section class="dept-page" id="dept-page">
+  <div class="dept-page-header">
+    <button type="button" class="dept-home-btn" id="dept-home">&#x2190; Back to Brand Pyramid</button>
+    <h1>Department Store Hierarchy</h1>
+    <p class="dept-sub">Where to find the brands &middot; US &amp; International</p>
+    <p class="dept-intro">Department stores are one of the most important distribution channels for menswear. They carry 70&ndash;80% of major brands at each tier under one roof, making them the best place to compare and discover. This hierarchy shows how they stack up.</p>
+  </div>
+
+  <div class="dept-pyr" id="dept-pyr"></div>
+
+  <div class="dept-sections" id="dept-sections"></div>
+
+  <div class="dept-burst" id="dept-burst">
+    <div class="dept-burst-header">
+      <button type="button" class="dept-burst-back" id="dept-burst-back">&#x2190; Back</button>
+      <h2 id="dept-burst-title"></h2>
+    </div>
+    <div class="dept-burst-note" id="dept-burst-note"></div>
+    <div class="dept-tiles" id="dept-tiles"></div>
+  </div>
 </section>
 
 <div class="overlay" id="overlay">
@@ -724,6 +758,9 @@ function renderTabs(){
   if(grooming.length) html += sectionHTML("Grooming", grooming);
   if(essentials.length) html += sectionHTML("Essentials", essentials);
   if(seasonal.length) html += sectionHTML("Seasonal", seasonal);
+  /* Department Store Hierarchy — separate reference page */
+  html += '<div class="tab-section-group"><span class="tab-section-label">Reference</span>' +
+    '<div class="tab-row"><button type="button" class="tab-dept" id="dept-tab-btn" aria-pressed="false">&#x1F3EC; Dept. Store Hierarchy</button></div></div>';
   $("tabs").innerHTML = html;
 }
 
@@ -987,108 +1024,143 @@ renderTabs();
 renderPyramid();
 
 
+
+
 /* ══════════════════════════════════════════════════════════════
-   Department Store Hierarchy — Reference Section
+   Department Store Hierarchy — Separate Reference Page
    ══════════════════════════════════════════════════════════════ */
-var DEPT_STORES = {
+var DEPT_DATA = {
   tiers: [
     {
       tier: 5, name: "Ultra-Luxury",
-      desc: "The pinnacle — invitation-level curation, personal shopping, and brands you won't find anywhere else.",
+      note: "The pinnacle of retail. Invitation-level curation, personal shopping, and brands you won\u2019t find elsewhere.",
       stores: [
-        {name:"Bergdorf Goodman", flag:"🇺🇸", desc:"The most exclusive department store in the US. Curated luxury with brands like Brunello Cucinelli, Kiton, and Loro Piana.", brands:"Brunello Cucinelli, Kiton, Loro Piana, Tom Ford, Zegna"},
+        {name:"Bergdorf Goodman", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Most exclusive department store in the US", desc:"Curated ultra-luxury with the most selective brand roster in American retail. Personal shopping is the norm, not the exception. The men\u2019s store across Fifth Avenue is a destination unto itself.", brands:"Brunello Cucinelli, Kiton, Loro Piana, Tom Ford, Zegna", city:"New York"}
       ]
     },
     {
       tier: 4, name: "Premium Luxury",
-      desc: "Flagship luxury shopping — broad designer selection, premium service, and aspirational brand mix.",
+      note: "Flagship luxury shopping with broad designer selection, premium service, and aspirational brand mix.",
       stores: [
-        {name:"Saks Fifth Avenue", flag:"🇺🇸", desc:"The classic American luxury department store. Strong in designer fashion with personal shopping services.", brands:"Gucci, Prada, Saint Laurent, Burberry, Valentino"},
-        {name:"Neiman Marcus", flag:"🇺🇸", desc:"Texas-born luxury retailer known for exceptional service and exclusive designer collaborations.", brands:"Brioni, Zegna, Canali, Isaia, Brunello Cucinelli"},
+        {name:"Saks Fifth Avenue", flag:"\ud83c\uddfa\ud83c\uddf8", known:"The classic American luxury department store", desc:"The iconic Fifth Avenue flagship spans 10 floors of luxury. Strong in designer fashion with personal shopping services. Recently renovated men\u2019s floors.", brands:"Gucci, Prada, Saint Laurent, Burberry, Valentino", city:"New York"},
+        {name:"Neiman Marcus", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Exceptional service and exclusive collaborations", desc:"Texas-born luxury retailer known for the best customer service in the business and exclusive designer collaborations.", brands:"Brioni, Zegna, Canali, Isaia, Brunello Cucinelli", city:"Dallas"}
       ]
     },
     {
       tier: 3, name: "Upper-Premium",
-      desc: "The sweet spot — accessible luxury with strong curation. Best place to discover quality brands across price points.",
+      note: "The sweet spot \u2014 accessible luxury with strong curation. Best place to discover quality brands across price points.",
       stores: [
-        {name:"Bloomingdale's", flag:"🇺🇸", desc:"Iconic NYC store balancing designer and contemporary brands. The 59th Street flagship is a destination.", brands:"Theory, Vince, AllSaints, Ted Baker, Hugo Boss"},
-        {name:"Nordstrom", flag:"🇺🇸", desc:"Best-in-class customer service with strong men's departments. Great alterations and return policy.", brands:"Canali, Billy Reid, Barbour, Reigning Champ, Good Man Brand"},
+        {name:"Bloomingdale\u2019s", flag:"\ud83c\uddfa\ud83c\uddf8", known:"NYC icon balancing designer and contemporary", desc:"The 59th Street flagship is a destination \u2014 10 floors spanning every price point. The men\u2019s floor has strong contemporary selection alongside designer names.", brands:"Theory, Vince, AllSaints, Ted Baker, Hugo Boss", city:"New York"},
+        {name:"Nordstrom", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Best-in-class customer service", desc:"Best-in-class customer service with strong men\u2019s departments. Great alterations and an unmatched return policy. The NYC flagship at 57th Street is a 7-floor showcase.", brands:"Canali, Billy Reid, Barbour, Reigning Champ, Good Man Brand", city:"Seattle"}
       ]
     },
     {
       tier: 2, name: "Mainstream",
-      desc: "Mass-market department stores — wide selection, frequent sales, solid basics and affordable brands.",
+      note: "Mass-market department stores \u2014 wide selection, frequent sales, solid basics and affordable brands.",
       stores: [
-        {name:"Macy's", flag:"🇺🇸", desc:"America's department store. Huge selection from basics to bridge brands, especially during sales events.", brands:"Calvin Klein, Tommy Hilfiger, Ralph Lauren, Levi's, Nike"},
-        {name:"Dillard's", flag:"🇺🇸", desc:"Regional department store strong in the South and Midwest. Good selection of classic American brands.", brands:"Polo Ralph Lauren, Cremieux, Hart Schaffner Marx, Johnston & Murphy"},
-        {name:"Belk", flag:"🇺🇸", desc:"Southern regional chain with a loyal following. Solid selection of mainstream and bridge brands.", brands:"Polo Ralph Lauren, Nautica, Columbia, Southern Tide"},
+        {name:"Macy\u2019s", flag:"\ud83c\uddfa\ud83c\uddf8", known:"America\u2019s department store", desc:"Huge selection from basics to bridge brands, especially during sales events. The Herald Square flagship is the world\u2019s largest department store.", brands:"Calvin Klein, Tommy Hilfiger, Ralph Lauren, Levi\u2019s, Nike", city:"New York"},
+        {name:"Dillard\u2019s", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Strong in the South and Midwest", desc:"Regional department store with a loyal following. Good selection of classic American brands and solid suiting departments.", brands:"Polo Ralph Lauren, Cremieux, Hart Schaffner Marx, Johnston & Murphy", city:"Little Rock"},
+        {name:"Belk", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Southern regional chain", desc:"Southern chain with deep roots and a loyal following. Solid selection of mainstream and bridge brands.", brands:"Polo Ralph Lauren, Nautica, Columbia, Southern Tide", city:"Charlotte"}
       ]
     },
     {
       tier: 1, name: "Value",
-      desc: "Budget-friendly department stores — basics, entry-level brands, and everyday essentials at accessible prices.",
+      note: "Budget-friendly department stores \u2014 basics, entry-level brands, and everyday essentials at accessible prices.",
       stores: [
-        {name:"JCPenney", flag:"🇺🇸", desc:"Affordable basics and private labels. Good for everyday essentials and workwear staples.", brands:"Stafford, St. John's Bay, J.Ferrar, Haggar"},
-        {name:"Kohl's", flag:"🇺🇸", desc:"Value-oriented with Kohl's Cash rewards. Strong private labels and licensed brands.", brands:"Apt. 9, Marc Anthony, Simply Vera, Sonoma Goods for Life"},
-        {name:"Boscov's", flag:"🇺🇸", desc:"Family-owned Northeast chain known for deep discounts and old-school department store charm.", brands:"Haggar, Van Heusen, Izod, Dockers"},
+        {name:"JCPenney", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Affordable basics and private labels", desc:"Good for everyday essentials and workwear staples. Private labels like Stafford offer decent suiting for the price.", brands:"Stafford, St. John\u2019s Bay, J.Ferrar, Haggar", city:"Plano, TX"},
+        {name:"Kohl\u2019s", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Value-oriented with Kohl\u2019s Cash rewards", desc:"Strong private labels and licensed brands. The Kohl\u2019s Cash rewards system makes already-affordable prices even lower.", brands:"Apt. 9, Marc Anthony, Simply Vera, Sonoma Goods for Life", city:"Menomonee Falls, WI"},
+        {name:"Boscov\u2019s", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Family-owned Northeast chain", desc:"Deep discounts and old-school department store charm. Family-owned since 1914.", brands:"Haggar, Van Heusen, Izod, Dockers", city:"Reading, PA"}
       ]
     }
   ],
-  offPrice: [
-    {name:"Saks OFF 5TH", flag:"🇺🇸", parent:"Saks Fifth Avenue", desc:"Outlet arm of Saks — past-season designer goods at 40–70% off retail."},
-    {name:"Nordstrom Rack", flag:"🇺🇸", parent:"Nordstrom", desc:"Nordstrom\'s off-price channel — current and past-season finds from brands Nordstrom carries."},
-    {name:"Bloomingdale's The Outlet", flag:"🇺🇸", parent:"Bloomingdale's", desc:"Outlet version of Bloomingdale\'s — mix of overstock and made-for-outlet product."},
-    {name:"TJ Maxx", flag:"🇺🇸", parent:"TJX Companies", desc:"The treasure hunt store — unpredictable but occasionally great designer finds at deep discounts."},
-    {name:"Marshalls", flag:"🇺🇸", parent:"TJX Companies", desc:"Sister store to TJ Maxx — similar treasure hunt model with slightly different brand mix."},
-    {name:"Ross", flag:"🇺🇸", parent:"Ross Stores", desc:"Discount chain focused on value. Less designer, more mainstream off-price."},
-    {name:"Burlington", flag:"🇺🇸", parent:"Burlington Stores", desc:"Off-price retailer with broad selection. Good for outerwear and basics at discount prices."}
-  ],
-  international: [
-    {name:"Harrods", flag:"🇬🇧", city:"London", desc:"The world\'s most famous luxury department store. 7 floors spanning every category of luxury goods."},
-    {name:"Selfridges", flag:"🇬🇧", city:"London", desc:"Innovative luxury retail — strong contemporary and streetwear curation alongside traditional luxury."},
-    {name:"Harvey Nichols", flag:"🇬🇧", city:"London", desc:"Fashion-forward luxury — known for emerging designers and cutting-edge style."},
-    {name:"Liberty London", flag:"🇬🇧", city:"London", desc:"Iconic Tudor building housing a unique mix of heritage and avant-garde brands."},
-    {name:"Le Bon Marché", flag:"🇫🇷", city:"Paris", desc:"The world\'s first department store (1838). LVMH-owned with exquisite curation."},
-    {name:"Galeries Lafayette", flag:"🇫🇷", city:"Paris", desc:"The grand dame of Paris retail — iconic glass dome and comprehensive brand selection."},
-    {name:"Printemps", flag:"🇫🇷", city:"Paris", desc:"Parisian institution with strong fashion focus and rooftop views of the Sacré-Cœur."},
-    {name:"KaDeWe", flag:"🇩🇪", city:"Berlin", desc:"Continental Europe's largest department store — massive luxury selection and legendary food hall."},
-    {name:"La Rinascente", flag:"🇮🇹", city:"Milan", desc:"Italy\'s premier department store — beautifully curated Italian and international luxury."},
-    {name:"Isetan", flag:"🇯🇵", city:"Tokyo", desc:"Japan\'s finest department store — impeccable curation and legendary men's floor in Shinjuku."},
-    {name:"Holt Renfrew", flag:"🇨🇦", city:"Multiple", desc:"Canada\'s answer to Saks — refined luxury with strong Canadian and international designer mix."},
-    {name:"Lane Crawford", flag:"🇭🇰", city:"Hong Kong", desc:"Asia\'s leading luxury fashion retailer — cutting-edge curation spanning East and West."},
-    {name:"El Palacio de Hierro", flag:"🇲🇽", city:"Mexico City", desc:"Mexico\'s leading luxury department store — comprehensive designer selection."}
-  ],
-  multibrand: [
-    {name:"Dover Street Market", flag:"🇬🇧", desc:"Comme des Garçons\' retail concept — avant-garde fashion as art installation. Locations in London, NYC, Tokyo, Beijing."},
-    {name:"Kith", flag:"🇺🇸", desc:"Ronnie Fieg\'s streetwear-meets-luxury concept — sneakers, collaborations, and curated lifestyle."},
-    {name:"The Armoury", flag:"🇭🇰", desc:"Menswear specialists — the gold standard for tailoring, accessories, and classic men's style."},
-    {name:"Mitchells", flag:"🇺🇸", desc:"Family-owned luxury chain (Mitchells, Richards, Wilkes Bashford) — white-glove service and deep brand relationships."},
-    {name:"Mr Porter", flag:"🇬🇧", desc:"NET-A-PORTER\'s menswear sibling — online luxury with editorial curation and exclusive capsules."},
-    {name:"SSENSE", flag:"🇨🇦", desc:"Montreal-based online platform — avant-garde and luxury streetwear with sharp editorial point of view."},
-    {name:"Mytheresa", flag:"🇩🇪", desc:"Munich-born online luxury — strong European designer selection and VIP personal shopping."},
-    {name:"END.", flag:"🇬🇧", desc:"Newcastle-born sneaker and streetwear destination — now a global luxury-meets-street platform."},
-    {name:"Bodega", flag:"🇺🇸", desc:"Hidden-entrance sneaker boutique in Boston and LA — streetwear curation with an underground edge."}
-  ],
-  nycGuide: [
-    {name:"Bloomingdale's 59th St", addr:"1000 Third Avenue", desc:"The flagship — 10 floors spanning every price point. The men's floor has strong contemporary selection."},
-    {name:"Nordstrom NYC", addr:"225 W 57th St", desc:"Nordstrom\'s NYC flagship — 7 floors with an excellent men's department and in-house alterations."},
-    {name:"Saks Fifth Avenue", addr:"611 Fifth Avenue", desc:"The iconic Fifth Avenue flagship — 10 floors of luxury with the recently renovated men's floors."},
-    {name:"Bergdorf Goodman Men's", addr:"745 Fifth Avenue", desc:"Separate men's store across from the main building — the most exclusive menswear curation in NYC."}
+  sections: [
+    {
+      id: "offprice", label: "Off-Price", tagClass: "dtg-off",
+      note: "Past-season and overstock goods from higher-tier stores at 40\u201370% off. Great for discovering brands above your usual price point.",
+      stores: [
+        {name:"Saks OFF 5TH", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Designer goods at 40\u201370% off retail", desc:"Outlet arm of Saks Fifth Avenue \u2014 past-season designer goods at significant discounts. Quality varies but gems are findable.", parent:"Saks Fifth Avenue"},
+        {name:"Nordstrom Rack", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Current and past-season Nordstrom finds", desc:"Nordstrom\u2019s off-price channel with a mix of current-season overstock and past-season finds from brands Nordstrom carries.", parent:"Nordstrom"},
+        {name:"Bloomingdale\u2019s The Outlet", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Overstock and made-for-outlet mix", desc:"Outlet version of Bloomingdale\u2019s \u2014 a mix of genuine overstock and made-for-outlet product. Check labels carefully.", parent:"Bloomingdale\u2019s"},
+        {name:"TJ Maxx", flag:"\ud83c\uddfa\ud83c\uddf8", known:"The treasure hunt store", desc:"Unpredictable but occasionally great designer finds at deep discounts. Requires patience and frequent visits.", parent:"TJX Companies"},
+        {name:"Marshalls", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Sister store to TJ Maxx", desc:"Similar treasure hunt model with a slightly different brand mix. Same parent company, same strategy.", parent:"TJX Companies"},
+        {name:"Ross", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Discount chain focused on value", desc:"Less designer, more mainstream off-price. Good for basics at rock-bottom prices.", parent:"Ross Stores"},
+        {name:"Burlington", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Off-price outerwear and basics", desc:"Good for outerwear and basics at discount prices. Formerly Burlington Coat Factory.", parent:"Burlington Stores"}
+      ]
+    },
+    {
+      id: "international", label: "International Luxury", tagClass: "dtg-intl",
+      note: "The world\u2019s finest department stores \u2014 worth visiting when traveling. Each offers a unique window into its country\u2019s fashion culture.",
+      stores: [
+        {name:"Harrods", flag:"\ud83c\uddec\ud83c\udde7", known:"World\u2019s most famous luxury store", desc:"7 floors spanning every category of luxury goods. The menswear halls are unmatched in scale and curation.", city:"London"},
+        {name:"Selfridges", flag:"\ud83c\uddec\ud83c\udde7", known:"Innovative luxury retail", desc:"Strong contemporary and streetwear curation alongside traditional luxury. Fashion-forward buying.", city:"London"},
+        {name:"Harvey Nichols", flag:"\ud83c\uddec\ud83c\udde7", known:"Fashion-forward luxury", desc:"Known for emerging designers and cutting-edge style. The menswear floors punch above their size.", city:"London"},
+        {name:"Liberty London", flag:"\ud83c\uddec\ud83c\udde7", known:"Heritage meets avant-garde", desc:"Iconic Tudor building housing a unique mix of heritage and avant-garde brands. The fabric department is legendary.", city:"London"},
+        {name:"Le Bon March\u00e9", flag:"\ud83c\uddeb\ud83c\uddf7", known:"World\u2019s first department store (1838)", desc:"LVMH-owned with exquisite curation. La Grande \u00c9picerie next door is the finest food hall in Paris.", city:"Paris"},
+        {name:"Galeries Lafayette", flag:"\ud83c\uddeb\ud83c\uddf7", known:"The grand dame of Paris retail", desc:"Iconic glass dome and comprehensive brand selection. The Boulevard Haussmann flagship is a tourist destination.", city:"Paris"},
+        {name:"Printemps", flag:"\ud83c\uddeb\ud83c\uddf7", known:"Parisian fashion institution", desc:"Strong fashion focus with a rooftop terrace overlooking the Sacr\u00e9-C\u0153ur. Excellent buyer\u2019s eye for emerging talent.", city:"Paris"},
+        {name:"KaDeWe", flag:"\ud83c\udde9\ud83c\uddea", known:"Continental Europe\u2019s largest", desc:"Massive luxury selection and a legendary food hall on the top floor. Berlin\u2019s answer to Harrods.", city:"Berlin"},
+        {name:"La Rinascente", flag:"\ud83c\uddee\ud83c\uddf9", known:"Italy\u2019s premier department store", desc:"Beautifully curated Italian and international luxury. The Milan flagship overlooks the Duomo.", city:"Milan"},
+        {name:"Isetan", flag:"\ud83c\uddef\ud83c\uddf5", known:"Japan\u2019s finest department store", desc:"Impeccable curation and legendary men\u2019s floor in Shinjuku. The buying is arguably the best in the world.", city:"Tokyo"},
+        {name:"Holt Renfrew", flag:"\ud83c\udde8\ud83c\udde6", known:"Canada\u2019s answer to Saks", desc:"Refined luxury with strong Canadian and international designer mix across major Canadian cities.", city:"Multiple"},
+        {name:"Lane Crawford", flag:"\ud83c\udded\ud83c\uddf0", known:"Asia\u2019s leading luxury fashion retailer", desc:"Cutting-edge curation spanning East and West. Strong eye for emerging Asian designers.", city:"Hong Kong"},
+        {name:"El Palacio de Hierro", flag:"\ud83c\uddf2\ud83c\uddfd", known:"Mexico\u2019s leading luxury store", desc:"Comprehensive designer selection serving Latin America\u2019s luxury market.", city:"Mexico City"}
+      ]
+    },
+    {
+      id: "multibrand", label: "Specialty & Online", tagClass: "dtg-multi",
+      note: "Curated concept stores and online platforms \u2014 smaller than department stores but sharper in point of view. These are where trends often start.",
+      stores: [
+        {name:"Dover Street Market", flag:"\ud83c\uddec\ud83c\udde7", known:"Fashion as art installation", desc:"Comme des Gar\u00e7ons\u2019 retail concept \u2014 avant-garde fashion presented as art. Locations in London, NYC, Tokyo, Beijing.", city:"London / NYC / Tokyo"},
+        {name:"Kith", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Streetwear meets luxury", desc:"Ronnie Fieg\u2019s concept merging sneakers, collaborations, and curated lifestyle. The cereal bar is iconic.", city:"New York"},
+        {name:"The Armoury", flag:"\ud83c\udded\ud83c\uddf0", known:"Gold standard for tailoring", desc:"Menswear specialists \u2014 the gold standard for classic tailoring, accessories, and men\u2019s style done right.", city:"Hong Kong / NYC"},
+        {name:"Mitchells", flag:"\ud83c\uddfa\ud83c\uddf8", known:"White-glove family-owned luxury", desc:"Family-owned luxury chain (Mitchells, Richards, Wilkes Bashford) \u2014 deep brand relationships and exceptional service.", city:"Connecticut / California"},
+        {name:"Mr Porter", flag:"\ud83c\uddec\ud83c\udde7", known:"Online luxury with editorial curation", desc:"NET-A-PORTER\u2019s menswear sibling \u2014 editorial approach to online luxury with exclusive capsule collections.", city:"Online"},
+        {name:"SSENSE", flag:"\ud83c\udde8\ud83c\udde6", known:"Avant-garde and luxury streetwear", desc:"Montreal-based online platform with a sharp editorial point of view. Strong in emerging and avant-garde designers.", city:"Online"},
+        {name:"Mytheresa", flag:"\ud83c\udde9\ud83c\uddea", known:"European luxury online", desc:"Munich-born online luxury with strong European designer selection and VIP personal shopping.", city:"Online"},
+        {name:"END.", flag:"\ud83c\uddec\ud83c\udde7", known:"Sneakers and streetwear destination", desc:"Newcastle-born sneaker and streetwear destination \u2014 now a global luxury-meets-street platform.", city:"Online"},
+        {name:"Bodega", flag:"\ud83c\uddfa\ud83c\uddf8", known:"Underground sneaker boutique", desc:"Hidden-entrance sneaker boutique in Boston and LA \u2014 streetwear curation with an underground edge.", city:"Boston / LA"}
+      ]
+    }
   ]
 };
 
-function renderDeptPyramid(){
-  $("dept-pyramid").innerHTML = DEPT_STORES.tiers.map(function(t){
-    return '<button type="button" class="dept-bar dt' + t.tier + '" data-dept-tier="' + t.tier + '">' +
-      '<span class="dept-tier-num">T' + t.tier + '</span> ' + t.name +
-      ' <span style="font-weight:400;font-size:.75rem;opacity:.8;">(' + t.stores.map(function(s){return s.name}).join(", ") + ')</span>' +
-      '</button>';
-  }).join("");
+var deptView = ""; // "" = pyramid overview, "tier-N", "offprice", "international", "multibrand"
+
+function openDeptPage(){
+  /* Hide main content */
+  document.querySelector("header").style.display = "none";
+  $("tabs").style.display = "none";
+  document.querySelector(".pyramid-section").style.display = "none";
+  if($("burst").classList.contains("open")){
+    $("burst").classList.remove("open");
+    $("pyramid").classList.remove("hidden");
+  }
+  $("burst").style.display = "none";
+  document.querySelector(".search-wrap").style.display = "none";
+  document.querySelector(".footer-note").style.display = "none";
+  /* Show dept page */
+  $("dept-page").classList.add("open");
+  deptView = "";
+  renderDeptPyr();
+  renderDeptSections();
+  $("dept-burst").classList.remove("open");
+  window.scrollTo({top:0, behavior:"smooth"});
 }
 
-function deptFlagsHTML(flag){
+function closeDeptPage(){
+  $("dept-page").classList.remove("open");
+  document.querySelector("header").style.display = "";
+  $("tabs").style.display = "";
+  document.querySelector(".pyramid-section").style.display = "";
+  $("burst").style.display = "";
+  document.querySelector(".search-wrap").style.display = "";
+  document.querySelector(".footer-note").style.display = "";
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function deptFlag(flag){
   if(!flag) return "";
-  var html = '<span class="dc-flag"><span class="flag-emoji">' + flag + '</span></span>';
+  var html = '<span class="flag-emoji">' + flag + '</span>';
   if(typeof twemoji !== "undefined"){
     var tmp = document.createElement("span");
     tmp.innerHTML = html;
@@ -1098,130 +1170,108 @@ function deptFlagsHTML(flag){
   return html;
 }
 
-function renderDeptOverview(){
-  var html = '';
-
-  /* Off-Price & Discount */
-  html += '<div class="dept-subsection"><h3>Off-Price & Discount Channels</h3>';
-  html += '<p class="dept-note">Past-season and overstock goods from higher-tier stores at 40–70% off. Great for discovering brands above your usual price point.</p>';
-  html += '<div class="dept-cards">';
-  DEPT_STORES.offPrice.forEach(function(s){
-    html += '<div class="dept-card">' +
-      '<div class="dc-name">' + deptFlagsHTML(s.flag) + esc(s.name) + '</div>' +
-      '<div class="dc-tier dct2" style="font-size:.68rem;">Off-Price · ' + esc(s.parent) + '</div>' +
-      '<div class="dc-desc">' + esc(s.desc) + '</div></div>';
-  });
-  html += '</div></div>';
-
-  /* International Luxury */
-  html += '<div class="dept-subsection"><h3>International Luxury Department Stores</h3>';
-  html += '<p class="dept-note">The world\'s finest department stores — worth visiting when traveling. Each offers a unique window into its country\'s fashion landscape.</p>';
-  html += '<div class="dept-cards">';
-  DEPT_STORES.international.forEach(function(s){
-    html += '<div class="dept-card">' +
-      '<div class="dc-name">' + deptFlagsHTML(s.flag) + esc(s.name) + '</div>' +
-      '<div class="dc-tier dct4">' + esc(s.city) + '</div>' +
-      '<div class="dc-desc">' + esc(s.desc) + '</div></div>';
-  });
-  html += '</div></div>';
-
-  /* Multibrand Boutiques */
-  html += '<div class="dept-subsection"><h3>Luxury Multibrand & Specialty Retailers</h3>';
-  html += '<p class="dept-note">Curated concept stores and online platforms — smaller than department stores but sharper in point of view. These are where trends often start.</p>';
-  html += '<div class="dept-cards">';
-  DEPT_STORES.multibrand.forEach(function(s){
-    html += '<div class="dept-card">' +
-      '<div class="dc-name">' + deptFlagsHTML(s.flag) + esc(s.name) + '</div>' +
-      '<div class="dc-desc">' + esc(s.desc) + '</div></div>';
-  });
-  html += '</div></div>';
-
-  /* NYC Guide */
-  html += '<div class="dept-subsection"><h3>NYC Department Store Guide</h3>';
-  html += '<p class="dept-note">The four flagship department stores in Manhattan — if you\'re in New York, these are the must-visits for menswear.</p>';
-  html += '<div class="dept-cards">';
-  DEPT_STORES.nycGuide.forEach(function(s){
-    html += '<div class="dept-card">' +
-      '<div class="dc-name">' + deptFlagsHTML("🇺🇸") + esc(s.name) + '</div>' +
-      '<div class="dc-tier dct3" style="font-size:.68rem;">' + esc(s.addr) + '</div>' +
-      '<div class="dc-desc">' + esc(s.desc) + '</div></div>';
-  });
-  html += '</div></div>';
-
-  /* Why luxury brands have own stores */
-  html += '<div class="dept-subsection"><h3>Why Luxury Brands Operate Their Own Stores</h3>';
-  html += '<p class="dept-note">The highest-tier brands (Tier 5) often limit or avoid department store distribution entirely. Here&#39;s why:</p>';
-  html += '<div class="dept-cards">';
-  var reasons = [
-    {title:"Pricing Control", desc:"Own stores let brands maintain full-price integrity without competing with department store sales and markdowns."},
-    {title:"Brand Experience", desc:"Flagship stores create immersive worlds — the architecture, service, and atmosphere all reinforce brand identity."},
-    {title:"Customer Data", desc:"Direct retail means owning the relationship — brands know exactly who's buying and can build long-term loyalty."},
-    {title:"Margin Protection", desc:"Cutting out the department store middleman means keeping the full margin — 30–50% more per sale."}
-  ];
-  reasons.forEach(function(r){
-    html += '<div class="dept-card"><div class="dc-name">' + esc(r.title) + '</div><div class="dc-desc">' + esc(r.desc) + '</div></div>';
-  });
-  html += '</div></div>';
-
-  $("dept-content").innerHTML = html;
+function renderDeptPyr(){
+  $("dept-pyr").innerHTML = DEPT_DATA.tiers.map(function(t){
+    return '<button type="button" class="dept-pyr-bar dp' + t.tier + '" data-dept-tier="' + t.tier + '">' +
+      '<span class="dp-num">T' + t.tier + '</span> ' + esc(t.name) + '</button>';
+  }).join("");
 }
 
-function showDeptTierDetail(tierNum){
-  var t = DEPT_STORES.tiers.find(function(x){ return x.tier === tierNum; });
+function renderDeptSections(){
+  var btns = DEPT_DATA.sections.map(function(s){
+    return '<button type="button" class="dept-sec-btn" data-dept-sec="' + s.id + '" aria-pressed="false">' + esc(s.label) + '</button>';
+  }).join("");
+  $("dept-sections").innerHTML = btns;
+}
+
+function showDeptTier(tierNum){
+  var t = DEPT_DATA.tiers.find(function(x){ return x.tier === tierNum; });
   if(!t) return;
-  var html = '<div class="dept-tier-detail">';
-  html += '<div class="dept-tier-title">Tier ' + t.tier + ' — ' + esc(t.name) + '</div>';
-  html += '<div class="dept-tier-desc">' + esc(t.desc) + '</div>';
-  html += '<div class="dept-cards">';
-  t.stores.forEach(function(s){
-    html += '<div class="dept-card">' +
-      '<div class="dc-name">' + deptFlagsHTML(s.flag) + esc(s.name) + '</div>' +
-      '<div class="dc-tier dct' + t.tier + '">Tier ' + t.tier + '</div>' +
-      '<div class="dc-desc">' + esc(s.desc) + '</div>' +
-      '<div class="dc-brands"><strong>Key Brands:</strong> ' + esc(s.brands) + '</div></div>';
-  });
-  html += '</div></div>';
-  $("dept-content").innerHTML = html;
-  $("dept-content").scrollIntoView({behavior:"smooth", block:"start"});
+  deptView = "tier-" + tierNum;
+  $("dept-pyr").style.display = "none";
+  $("dept-sections").style.display = "none";
+  $("dept-burst-title").textContent = "Tier " + t.tier + " \u2014 " + esc(t.name);
+  $("dept-burst-note").textContent = t.note;
+  $("dept-tiles").innerHTML = t.stores.map(function(s){
+    return '<div class="dept-tile">' +
+      '<div class="dt-name">' + deptFlag(s.flag) + ' ' + esc(s.name) + '</div>' +
+      '<div class="dt-known">' + esc(s.known) + '</div>' +
+      '<div class="dt-desc">' + esc(s.desc) + '</div>' +
+      '<div class="dt-meta"><span class="dt-tag dtg' + t.tier + '">Tier ' + t.tier + '</span></div>' +
+      (s.brands ? '<div class="dt-brands"><strong>Key Brands:</strong> ' + esc(s.brands) + '</div>' : '') +
+      '</div>';
+  }).join("");
+  $("dept-burst").classList.add("open");
+  $("dept-burst").scrollIntoView({behavior:"smooth", block:"start"});
 }
 
-/* Dept Store event handlers */
-var deptOpen = false;
-$("dept-toggle").addEventListener("click", function(){
-  deptOpen = !deptOpen;
-  $("dept-toggle").setAttribute("aria-pressed", deptOpen);
-  if(deptOpen){
-    /* Hide brand sections, show dept section */
-    $("tabs").style.display = "none";
-    document.querySelector(".pyramid-section").style.display = "none";
-    $("burst").style.display = "none";
-    document.querySelector(".search-wrap").style.display = "none";
-    $("dept-section").classList.add("open");
-    renderDeptPyramid();
-    renderDeptOverview();
-    $("dept-section").scrollIntoView({behavior:"smooth", block:"start"});
-  } else {
-    closeDeptSection();
+function showDeptSection(secId){
+  var sec = DEPT_DATA.sections.find(function(x){ return x.id === secId; });
+  if(!sec) return;
+  deptView = secId;
+  $("dept-pyr").style.display = "none";
+  /* Highlight active section button */
+  var btns = $("dept-sections").querySelectorAll(".dept-sec-btn");
+  btns.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.deptSec === secId ? "true" : "false"); });
+  $("dept-sections").style.display = "";
+  $("dept-burst-title").textContent = sec.label;
+  $("dept-burst-note").textContent = sec.note;
+  $("dept-tiles").innerHTML = sec.stores.map(function(s){
+    return '<div class="dept-tile">' +
+      '<div class="dt-name">' + deptFlag(s.flag) + ' ' + esc(s.name) + '</div>' +
+      '<div class="dt-known">' + esc(s.known) + '</div>' +
+      '<div class="dt-desc">' + esc(s.desc) + '</div>' +
+      '<div class="dt-meta">' +
+        '<span class="dt-tag ' + sec.tagClass + '">' + esc(sec.label) + '</span>' +
+        (s.parent ? '<span class="dt-tag dtg2">' + esc(s.parent) + '</span>' : '') +
+        (s.city ? '<span class="dt-tag dtg-intl">' + esc(s.city) + '</span>' : '') +
+      '</div>' +
+      '</div>';
+  }).join("");
+  $("dept-burst").classList.add("open");
+  $("dept-burst").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+function deptBurstBack(){
+  deptView = "";
+  $("dept-burst").classList.remove("open");
+  $("dept-pyr").style.display = "";
+  $("dept-sections").style.display = "";
+  /* Reset section buttons */
+  var btns = $("dept-sections").querySelectorAll(".dept-sec-btn");
+  btns.forEach(function(b){ b.setAttribute("aria-pressed", "false"); });
+  $("dept-pyr").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+/* Event listeners */
+document.addEventListener("click", function(e){
+  /* Dept tab button */
+  if(e.target.closest("#dept-tab-btn") || e.target.closest(".tab-dept")){
+    openDeptPage();
+    return;
   }
-});
-
-function closeDeptSection(){
-  deptOpen = false;
-  $("dept-toggle").setAttribute("aria-pressed", "false");
-  $("dept-section").classList.remove("open");
-  $("tabs").style.display = "";
-  document.querySelector(".pyramid-section").style.display = "";
-  $("burst").style.display = "";
-  document.querySelector(".search-wrap").style.display = "";
-  window.scrollTo({top:0, behavior:"smooth"});
-}
-
-$("dept-back").addEventListener("click", closeDeptSection);
-
-$("dept-pyramid").addEventListener("click", function(e){
-  var bar = e.target.closest(".dept-bar");
-  if(!bar) return;
-  showDeptTierDetail(+bar.dataset.deptTier);
+  /* Home from dept */
+  if(e.target.closest("#dept-home")){
+    closeDeptPage();
+    return;
+  }
+  /* Dept pyramid bar */
+  var bar = e.target.closest(".dept-pyr-bar");
+  if(bar){
+    showDeptTier(+bar.dataset.deptTier);
+    return;
+  }
+  /* Dept section button */
+  var secBtn = e.target.closest(".dept-sec-btn");
+  if(secBtn){
+    showDeptSection(secBtn.dataset.deptSec);
+    return;
+  }
+  /* Dept burst back */
+  if(e.target.closest("#dept-burst-back")){
+    deptBurstBack();
+    return;
+  }
 });
 
 </script>
