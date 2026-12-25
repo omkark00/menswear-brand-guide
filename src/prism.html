@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/twemoji.min.js" crossorigin="anonymous"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0}
 button{-webkit-user-select:none;user-select:none;touch-action:manipulation;}
@@ -270,8 +271,9 @@ header p.intro{
 .tile .who .star{color:var(--t3);font-size:.75rem;}
 .tile .known{font-size:.75rem;color:var(--fg2);line-height:1.35;}
 .tile .meta{font-size:.68rem;color:var(--fg3);font-weight:400;}
-.flags{display:inline-flex;gap:1px;margin-right:3px;}
+.flags{display:inline-flex;gap:1px;margin-right:3px;align-items:center;}
 .flag-emoji{font-size:.9em;line-height:1;}
+.flag-emoji img.emoji{height:1em;width:1em;margin:0;vertical-align:-0.1em;}
 
 .fame{font-size:.55rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 5px;border-radius:4px;margin-left:auto;white-space:nowrap;flex-shrink:0;}
 .fame-5{background:#C45D3E;color:#fff;font-size:.6rem;padding:2px 7px;}
@@ -368,7 +370,40 @@ header p.intro{
 }
 .footer-note span{color:var(--t3);}
 
-/* ── Responsive ── */
+/* ── Desktop enhancements ── */
+@media(min-width:769px){
+  body{max-width:1400px;margin:0 auto;}
+  header{padding:3.5rem 0 2rem;}
+  header h1{font-size:clamp(2.4rem,4vw,3.5rem);}
+  header p.intro{max-width:600px;font-size:.9rem;}
+  .tabs{max-width:800px;margin:0 auto;}
+  .pyramid-section{max-width:600px;}
+  .burst-section{max-width:1200px;}
+  .burst-header{padding:1.2rem 0;}
+  .burst-header h2{font-size:1.6rem;}
+  .tiles{
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:12px;padding:1rem 0 2.5rem;
+  }
+  .tile{padding:1rem 1.1rem;}
+  .tile .who{font-size:.9rem;}
+  .tile .known{font-size:.78rem;}
+  .tile:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 4px 20px rgba(26,24,22,.1);}
+  /* Detail panel as centered modal on desktop */
+  .overlay{align-items:center;}
+  .panel{
+    border-radius:var(--radius);
+    max-width:720px;max-height:80vh;
+    transform:translateY(40px) scale(.97);
+    box-shadow:0 20px 60px rgba(0,0,0,.18);
+  }
+  .overlay.open .panel{transform:translateY(0) scale(1);}
+  .panel .handle{display:none;}
+  .panel .meta-grid{grid-template-columns:1fr 1fr;}
+  .search-wrap{max-width:480px;}
+}
+
+/* ── Responsive (mobile) ── */
 @media(max-width:768px){
   header{padding:2rem 0 1rem;}
   header h1{font-size:1.8rem;}
@@ -494,7 +529,14 @@ function flagsHTML(value){
   if(!value) return "";
   const emojis = value.split("/").flatMap(p => extractEmoji(p.trim()));
   if(!emojis.length) return "";
-  return '<span class="flags">' + emojis.map(e => '<span class="flag-emoji">' + e + '</span>').join("") + '</span>';
+  var html = '<span class="flags">' + emojis.map(e => '<span class="flag-emoji">' + e + '</span>').join("") + '</span>';
+  if(typeof twemoji !== "undefined"){
+    var tmp = document.createElement("span");
+    tmp.innerHTML = html;
+    twemoji.parse(tmp, {folder:"svg",ext:".svg",base:"https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/"});
+    html = tmp.innerHTML;
+  }
+  return html;
 }
 function catName(code){ const c = guide().cats.find(x => x.id === code); return c ? c.name : code; }
 function tierOf(n){ return guide().tiers.find(t => t.n === n); }
