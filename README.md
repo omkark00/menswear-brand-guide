@@ -1,71 +1,105 @@
-# Menswear Brand Explorer
+# Brand Hierarchy Pyramid
 
-An interactive guide to **245+ men's clothing brands** across five quality/price tiers — with honest descriptions, brand positioning analysis, country of origin, and distribution channels.
+An interactive guide to **1,129 men's brand profiles** (714 unique brands) across **12 categories** and five positioning tiers — with honest descriptions, brand positioning analysis, pricing intelligence, and distribution data.
 
-**[Live Demo](https://claude.ai/artifact/5qTmMr1GTdDrjn6kCbJyqi)** (requires Claude access)
+**[Live Site](https://omkark00.github.io/menswear-brand-guide/prism.html)** | **[Claude Artifact](https://claude.ai/artifact/CFaGeVon9Un5ZvSRMRGxHf)**
 
-## Quick Start
+## What It Is
 
-The app is a single self-contained HTML file. Open it in any browser:
+A single-page brand intelligence tool that maps where men's brands sit relative to their competitors using Kevin Keller's brand positioning framework (Points of Parity / Points of Differentiation) from Dartmouth's Tuck School of Business.
 
-```bash
-open src/index.html
-```
+Each brand profile includes tier placement, category, description, what it's known for, target audience, country of origin, distribution channels, fame/recognition level, price anchor, who actually wears it, and best entry point product.
 
-No build step, no dependencies, no framework required.
+## Categories
 
-## What's Inside
-
-| File | Purpose |
-|------|---------|
-| `src/index.html` | The complete interactive page (~180KB, single-file) |
-| `data/brands.json` | All brand data as structured JSON (for integrations) |
-| `docs/HANDOFF.md` | **Full project context** — read this first if continuing development |
-| `scripts/` | Python build scripts used to assemble the data |
-
-## Brand Data
-
-Each of the 245 brands has:
-- **Tier** (1–5): Mass Market → Designer/Luxury
-- **Category**: Minimalist, Heritage, Street, Tailored, Athletic, General
-- **Description**: Honest, no-marketing-speak assessment
-- **Known for**: One-line identity
-- **Points of Parity / Differentiation**: Kevin Keller's brand positioning framework
-- **Target Audience**: Age + psychographic profile
-- **Country of origin**: With flag emoji
-- **Distribution**: Where to buy (own stores, Nordstrom, Saks, etc.)
+| Category | Brands | Subcategories |
+|----------|--------|---------------|
+| Clothing | 249 | Minimalist, Heritage & Prep, Street & Tech, Tailored, Athletic, General |
+| Watches | 77 | Dive, Sport, Tool, Luxury, Contemporary, Independent |
+| Fragrances | 69 | Fresh, Woody, Spicy, Citrus, Niche, General |
+| Shoes | 60 | Dress, Casual, Sneaker, Boot, Outdoor, General |
+| Eyewear | 63 | Independent, Fashion House, Heritage, Digital, Performance, General |
+| Winter Wear | 319 | Knitwear, Outerwear, Accessories, Boots, Travel, Base Layers |
+| Knitwear | 186 | Italian Premium, Shetland/British, Ultra-Luxury, Pacific Cashmere, Cotton/Tropical, Heritage Rugged, Nordic/Wool, Contemporary Designer, Mass/Accessible, Direct/Luxury |
+| Bags & Luggage | 25 | Briefcase, Rucksack, Duffle, Luggage, General |
+| Skincare | 22 | Clinical, Simple, Budget, General |
+| Haircare | 13 | Styling, Wash, General |
+| Underwear | 27 | Underwear, Vests, General |
+| Socks | 19 | Dress, Athletic, General |
 
 ## Tier System
 
-| Tier | Name | Price Range | Brands |
-|------|------|-------------|--------|
-| 1 | Mass Market / Fast Fashion | $15–$60 | 42 |
-| 2 | Solid Everyday | $40–$120 | 92 |
-| 3 | Contemporary / Elevated | $100–$400 | 47 |
-| 4 | Premium Contemporary | $250–$800 | 27 |
-| 5 | Designer / Luxury | $500–$2,000+ | 37 |
+| Tier | Positioning | What You're Paying For |
+|------|------------|----------------------|
+| 1 | Mass Market / Fast Fashion | Pure utility — price and availability |
+| 2 | Solid Everyday Brands | Brand identity enters the equation |
+| 3 | Contemporary / Elevated | Craft threshold — design vision and material quality |
+| 4 | Premium Contemporary | Connoisseur territory — whisper-quiet marketing |
+| 5 | Designer / Luxury | Stealth wealth, status signaling, or artistic expression |
 
-## Working with the Data
+Tiers represent market positioning, not product quality. A specialist at Tier 2 may deliver better product quality in its category than a luxury fashion house at Tier 5.
 
-Extract or regenerate the JSON from the HTML source:
+## Per-Brand Data
 
-```bash
-cd scripts
-python3 extract_brands_to_json.py
+Each of the 1,129 brand-category entries includes:
+
+- **Tier** (1-5) with category-specific price ranges
+- **Subcategory** within its guide
+- **Description** — honest, no-marketing-speak assessment
+- **Known For** — one-line brand identity
+- **Points of Parity** — table-stakes attributes for competing in its category
+- **Points of Differentiation** — unique competitive advantages
+- **Target Audience** — age range and psychographic profile
+- **Country of Origin** with flag emoji
+- **Distribution** — where to buy (own stores, Nordstrom, Saks, etc.)
+- **Fame Score** (1-5) — how top-of-mind the brand is within its specific category
+- **Brand Tags** — curated positioning adjectives
+- **Price Anchor** — signature product and typical price
+- **Who Wears This** — real-world consumer profile
+- **Best Entry Point** — recommended first purchase
+
+## File Structure
+
+```
+menswear-brand-guide/
+├── .github/workflows/deploy.yml    # GitHub Pages deployment
+├── src/
+│   ├── prism.html                  # The main application (~1MB, self-contained)
+│   ├── index.html                  # Original clothing-only page
+│   ├── watches.html                # Standalone watch guide
+│   ├── fragrances.html             # Standalone fragrance guide
+│   ├── shoes.html                  # Standalone shoe guide
+│   ├── pyramid.html                # Grok's pyramid visualization
+│   ├── floor.html                  # Grok's burst visualization
+│   └── assets/                     # Flag PNGs, brand logos
+├── EVOLUTION.md                    # Development history and context
+└── README.md
 ```
 
-The JSON output (`data/brands.json`) is structured for easy consumption by any framework or tool.
+The main page is `src/prism.html` — a single self-contained HTML file with embedded JSON data, CSS, and JavaScript. No build step, no dependencies, no framework.
 
-## Continuing Development
+## Deployment
 
-Read `docs/HANDOFF.md` for the full context — origin story, design decisions, what was tried and rejected, and future directions. It's written as a comprehensive handoff brief for any developer or AI agent picking this up.
+Hosted on GitHub Pages via GitHub Actions. The workflow deploys the `src/` folder. The live site updates automatically on push to `main`.
 
 ## Stack
 
-- Vanilla HTML/CSS/JS (no framework)
+- Vanilla HTML / CSS / JS (no framework)
 - Google Fonts: Bricolage Grotesque + Outfit
-- Python 3 for build scripts
-- Dark-first with full light mode support
+- Python 3 for data build scripts
+- GitHub Pages for hosting
+
+## Development History
+
+This project evolved iteratively across many sessions:
+
+1. Started as a 245-brand clothing guide
+2. Added watches, fragrances, shoes, eyewear as standalone pages
+3. Combined into a unified pyramid visualization (prism.html)
+4. Expanded to 12 categories with 1,129 brand entries
+5. Added fame scoring, brand tags, pricing intelligence, and consumer profiles
+
+See `EVOLUTION.md` for the full development context.
 
 ## License
 
