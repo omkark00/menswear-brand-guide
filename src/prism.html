@@ -731,7 +731,7 @@ function showDetail(b){
     '</div>' +
     '<div class="meta-grid">' +
       '<div class="meta-item"><div class="label">Known For</div><div class="value">' + esc(b.known) + '</div></div>' +
-      '<div class="meta-item"><div class="label">Country</div><div class="value">' + esc(b.country) + '</div></div>' +
+      '<div class="meta-item"><div class="label">Country</div><div class="value">' + flagsHTML(b.country) + ' ' + esc((b.country||'').replace(/[\uD83C][\uDDE6-\uDDFF][\uD83C][\uDDE6-\uDDFF]\s*/g,'')) + '</div></div>' +
       '<div class="meta-item"><div class="label">Distribution</div><div class="value">' + esc(b.dist) + '</div></div>' +
       '<div class="meta-item"><div class="label">Target Audience</div><div class="value">' + esc(b.audience || "") + '</div></div>' +
       '<div class="meta-item"><div class="label">Points of Parity</div><div class="value">' + esc(b.pop) + '</div></div>' +
