@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/twemoji.min.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0}
 button{-webkit-user-select:none;user-select:none;touch-action:manipulation;}
@@ -533,7 +533,7 @@ function flagsHTML(value){
   if(typeof twemoji !== "undefined"){
     var tmp = document.createElement("span");
     tmp.innerHTML = html;
-    twemoji.parse(tmp, {folder:"svg",ext:".svg",base:"https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/"});
+    twemoji.parse(tmp, {folder:"svg",ext:".svg",base:"https://cdn.jsdelivr.net/gh/jdecked/twemoji@v15.1.0/assets/"});
     html = tmp.innerHTML;
   }
   return html;
