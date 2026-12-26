@@ -1,8 +1,8 @@
 # Brand Hierarchy Pyramid
 
-An interactive guide to **1,129 men's brand profiles** (714 unique brands) across **12 categories** and five positioning tiers — with honest descriptions, brand positioning analysis, pricing intelligence, and distribution data.
+An interactive guide to **1,245 men's brand profiles** across **15 categories** and five positioning tiers — with honest descriptions, brand positioning analysis, pricing intelligence, and distribution data.
 
-**[Live Site](https://omkark00.github.io/menswear-brand-guide/prism.html)** | **[Claude Artifact](https://claude.ai/artifact/CFaGeVon9Un5ZvSRMRGxHf)**
+**[Live Site](https://omkark00.github.io/menswear-brand-guide/pyramid.html)** | **[Claude Artifact](https://claude.ai/artifact/CFaGeVon9Un5ZvSRMRGxHf)**
 
 ## What It Is
 
@@ -41,7 +41,7 @@ Tiers represent market positioning, not product quality. A specialist at Tier 2 
 
 ## Per-Brand Data
 
-Each of the 1,129 brand-category entries includes:
+Each of the 1,245 brand-category entries includes:
 
 - **Tier** (1-5) with category-specific price ranges
 - **Subcategory** within its guide
@@ -64,19 +64,19 @@ Each of the 1,129 brand-category entries includes:
 menswear-brand-guide/
 ├── .github/workflows/deploy.yml    # GitHub Pages deployment
 ├── src/
-│   ├── prism.html                  # The main application (~1MB, self-contained)
+│   ├── pyramid.html                # The main application (~1MB, self-contained)
 │   ├── index.html                  # Original clothing-only page
 │   ├── watches.html                # Standalone watch guide
 │   ├── fragrances.html             # Standalone fragrance guide
 │   ├── shoes.html                  # Standalone shoe guide
-│   ├── pyramid.html                # Grok's pyramid visualization
+
 │   ├── floor.html                  # Grok's burst visualization
 │   └── assets/                     # Flag PNGs, brand logos
 ├── EVOLUTION.md                    # Development history and context
 └── README.md
 ```
 
-The main page is `src/prism.html` — a single self-contained HTML file with embedded JSON data, CSS, and JavaScript. No build step, no dependencies, no framework.
+The main page is `src/pyramid.html` — a single self-contained HTML file with embedded JSON data, CSS, and JavaScript. No build step, no dependencies, no framework.
 
 ## Deployment
 
@@ -95,7 +95,7 @@ This project evolved iteratively across many sessions:
 
 1. Started as a 245-brand clothing guide
 2. Added watches, fragrances, shoes, eyewear as standalone pages
-3. Combined into a unified pyramid visualization (prism.html)
+3. Combined into a unified pyramid visualization
 4. Expanded to 12 categories with 1,129 brand entries
 5. Added fame scoring, brand tags, pricing intelligence, and consumer profiles
 

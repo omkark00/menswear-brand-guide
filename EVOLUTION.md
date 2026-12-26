@@ -25,9 +25,9 @@ Grok's second iteration, taking a different visual approach. Instead of a vertic
 - Different layout philosophy from the pyramid
 - Light theme
 
-### 3. `prism.html` — Brand Hierarchy Pyramid (by Claude)
+### 3. `pyramid.html` — Brand Hierarchy Pyramid (by Claude)
 
-The current primary page and the most feature-rich version. Originally called "Brand Prism," renamed to "Brand Hierarchy Pyramid." This page combines the pyramid structure with an animated burst interaction, category filtering, full-text search, and a detailed slide-up panel for each brand.
+The current primary page and the most feature-rich version. Originally called "Brand Pyramid," renamed to "Brand Hierarchy Pyramid." This page combines the pyramid structure with an animated burst interaction, category filtering, full-text search, and a detailed slide-up panel for each brand.
 
 **Key characteristics:**
 - Warm editorial design with Bricolage Grotesque + Outfit fonts
@@ -76,8 +76,8 @@ The current primary page and the most feature-rich version. Originally called "B
 
 ## Other Pages in the Repo
 
-- `home.html` / `index.html` — Claude's original clothing-only interactive page (predecessor to prism.html)
-- `watches.html`, `fragrances.html`, `shoes.html` — Claude's standalone category pages (now consolidated into prism.html tabs)
+- `home.html` / `index.html` — Claude's original clothing-only interactive page (predecessor to pyramid.html)
+- `watches.html`, `fragrances.html`, `shoes.html` — Claude's standalone category pages (now consolidated into pyramid.html tabs)
 - `guide.html` — Grok's reading-first guide for all brands
 - `unified.html` — Grok's unified explorer for all brands
 
@@ -89,9 +89,9 @@ The current primary page and the most feature-rich version. Originally called "B
 2. Grok built `pyramid.html` — a pyramid with brand logos and flags
 3. Grok built `floor.html` — an alternative burst/explosion layout
 4. Claude built standalone pages for watches, fragrances, and shoes
-5. Claude built `prism.html` (originally "Brand Prism") — combining the best ideas: pyramid + burst animation + search + detail panel + warm editorial design
+5. Claude built `pyramid.html` (originally "Brand Pyramid") — combining the best ideas: pyramid + burst animation + search + detail panel + warm editorial design
 6. Added emoji flags (replacing PNG assets) and mobile responsiveness
-7. Consolidated watches, fragrances, and shoes into prism.html as tabs
+7. Consolidated watches, fragrances, and shoes into pyramid.html as tabs
 8. Added men's eyewear (63 brands) as a fifth tab
 9. Added men's winter wear (85 brands) as a sixth tab
 10. Renamed to "Brand Hierarchy Pyramid"
