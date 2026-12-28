@@ -267,6 +267,7 @@ header p.intro{
   background:var(--card);border:1px solid var(--line);
   cursor:pointer;text-align:left;
   font-family:'Outfit',sans-serif;
+  overflow:hidden;min-width:0;
   transition:transform .2s cubic-bezier(.34,1.56,.64,1),
              box-shadow .2s ease,border-color .2s ease;
 }
@@ -278,18 +279,20 @@ header p.intro{
 .tile .who{
   display:flex;align-items:center;gap:.35rem;
   font-size:.88rem;font-weight:600;color:var(--fg);
+  overflow:hidden;min-width:0;
 }
+.tile .who>span:nth-child(2){overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex-shrink:1;}
 .tile .who .ep-star{
-  color:#D4A017;font-size:.85em;margin-left:3px;vertical-align:middle;line-height:1;
+  color:#D4A017;font-size:.85em;margin-left:2px;line-height:1;flex-shrink:0;
 }
-.tile .known{font-size:.75rem;color:var(--fg2);line-height:1.35;}
-.tile .meta{font-size:.68rem;color:var(--fg3);font-weight:400;}
+.tile .known{font-size:.75rem;color:var(--fg2);line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.tile .meta{font-size:.68rem;color:var(--fg3);font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .tile .sv{color:var(--accent);font-weight:500;}
 .flags{display:inline-flex;gap:1px;margin-right:3px;align-items:center;}
 .flag-emoji{font-size:.9em;line-height:1;}
-.fame{font-size:.55rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 5px;border-radius:4px;margin-left:auto;white-space:nowrap;flex-shrink:0;max-width:45%;text-align:right;}
+.fame{font-size:.55rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 5px;border-radius:4px;margin-left:auto;white-space:nowrap;flex-shrink:0;max-width:40%;overflow:hidden;text-overflow:ellipsis;text-align:right;}
 .fame-3{background:var(--accent);color:#fff;font-size:.6rem;padding:2px 7px;}
-.fame-2{background:transparent;color:var(--fg2);border:1.5px solid var(--fg3);font-size:.45rem;white-space:normal;line-height:1.2;}
+.fame-2{background:transparent;color:var(--fg2);border:1.5px solid var(--fg3);font-size:.45rem;white-space:nowrap;line-height:1.2;overflow:hidden;text-overflow:ellipsis;}
 .fame-1{background:transparent;color:var(--fg3);font-size:.5rem;font-weight:400;letter-spacing:.03em;font-style:italic;text-transform:none;}
 .tile-noncore{opacity:.55;border-style:dashed;}
 .tile-noncore:hover{opacity:.85;}
@@ -1083,7 +1086,7 @@ function crossCatHtml(b){
   return h;
 }
 function fameBadge(f){
-  var labels = {3:"Prominent",2:"Relatively Less Known",1:"Niche"};
+  var labels = {3:"Prominent",2:"Less Known",1:"Niche"};
   return '<span class="fame fame-' + f + '">' + (labels[f]||"") + '</span>';
 }
 var EP_STAR = '<span class="ep-star">★</span>';
