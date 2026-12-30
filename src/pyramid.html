@@ -984,6 +984,7 @@ function renderTabs(){
   var grooming = ["fragrances","skincare","haircare"].filter(function(id){ return gMap[id]; });
   var essentials = ["underwear","socks"].filter(function(id){ return gMap[id]; });
   var seasonal = ["winter","knitwear","outdoor","activewear"].filter(function(id){ return gMap[id]; });
+  var tailoring = ["suiting"].filter(function(id){ return gMap[id]; });
 
   function sectionHTML(label, ids){
     return '<div class="tab-section-group"><span class="tab-section-label">' + label + '</span>' +
@@ -994,6 +995,7 @@ function renderTabs(){
   /* Clothing — space-bar pill in its own section */
   if(gMap.clothing) html += '<div class="tab-section-group"><div class="tab-row">' + tabBtn(gMap.clothing, true) + '</div></div>';
   /* Category sections with clear visual separation */
+  if(tailoring.length) html += sectionHTML("Tailoring", tailoring);
   if(accessories.length) html += sectionHTML("Accessories", accessories);
   if(grooming.length) html += sectionHTML("Grooming", grooming);
   if(essentials.length) html += sectionHTML("Essentials", essentials);
